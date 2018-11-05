@@ -1,4 +1,4 @@
-[GIS Community of Practice Resources](https://github.com/ICPI/GIS/wiki/GIS-Community-of-Practice-Resources)
+[GIS Community of Practice Resources](https://github.com/ICPI/GIS/wiki)
 - [Guidance Documents](https://github.com/ICPI/GIS/wiki/Guidance-Documents)
 - [PEPFAR-specific Spatial Data Management & Related Resources](https://github.com/ICPI/GIS/wiki/PEPFAR-Spatial-Data-Management)
 - [Software & Tools](https://github.com/ICPI/GIS/wiki/Software-&-Tools)
