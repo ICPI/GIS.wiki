@@ -1,0 +1,7 @@
+[GIS Community of Practice Resources](https://github.com/ICPI/GIS/wiki/GIS-Community-of-Practice-Resources)
+- [Guidance Documents](https://github.com/ICPI/GIS/wiki/Guidance-Documents)
+- [PEPFAR-specific Spatial Data Management & Related Resources](https://github.com/ICPI/GIS/wiki/PEPFAR-Spatial-Data-Management)
+- [Software & Tools](https://github.com/ICPI/GIS/wiki/Software-&-Tools)
+- [Data Sources](https://github.com/ICPI/GIS/wiki/Data-Sources)
+- [Training Resources](https://github.com/ICPI/GIS/wiki/Training-Resources)
+- [Health Geography Research](https://github.com/ICPI/GIS/wiki/Health-Geography-Research)
