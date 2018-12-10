@@ -7,7 +7,7 @@ _The DATIM GIS OU Hierarchy Guide provides a reference for the prioritization-, 
 ### [PEPFAR-managed Boundary Files](http://www.arcgis.com/home/group.html?id=03fd0317a7b54d6b9a52139ab3b51702#overview)
 _Boundary files used within the PEPFAR program are maintained at HQ with support from the ICPI GIS team, and are what power the maps in both DATIM and Panorama. We work to match the boundary files to the hierarchies country teams enter into DATIM. The files are housed on ArcGIS Online (AGOL) in a group called PEFPAR_ALL. AGOL requires a username and password which is handled by each agency individually._
  
-* [CDC-PEPFAR AGOL Instruction & Orientation](https://www.pepfar.net/OGAC-HQ/icpi/Shared%20Documents/Clusters/Geospatial%20Data/Archived%20Workstream%20Documents/Training/CDC-PEPFAR%20ArcGIS%20Online%20(AGOL)%20Instruction%20%26%20Orientation.pptx) - This slide deck guides CDC/PEPFAR personnel on the process to access ArcGIS Online & the PEPFAR spatial data repository
+* [CDC-PEPFAR AGOL Instruction & Orientation](https://www.pepfar.net/OGAC-HQ/icpi/Shared%20Documents/Clusters/Geospatial%20Data/Projects/Community%20of%20Pratice/Wiki/CDC-PEPFAR%20ArcGIS%20Online%20(AGOL)%20Instruction%20%20Orientation%20(2018Dec3).pptx) **_Updated Dec 2018_** - This slide deck guides CDC/PEPFAR personnel on the process to access ArcGIS Online & the PEPFAR spatial data repository
 * [USAID AGOL Instruction & Orientation](https://www.pepfar.net/OGAC-HQ/icpi/Shared%20Documents/Clusters/Geospatial%20Data/Projects/Community%20of%20Pratice/Wiki/04_USAID_AGOL_PEPFAR_ALL_20170324.pdf) - This document provides instructions on how to get an account, join the PEPFAR_ALL group, and access shapefiles.
 
 Coming soon: boundary file metadata & change over time!
