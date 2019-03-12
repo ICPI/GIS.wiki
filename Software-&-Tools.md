@@ -25,6 +25,9 @@ _The above linked tools facilitate the creation of contiguous cartograms. Contin
 ### [ColorBrewer](http://colorbrewer2.org/)
 _Color advice for cartography_
 
+### [Data-driven Color Schemes](https://carto.com/carto-colors/)
+_Custom color schemes built on top of well-known standards for color use on maps, with next generation enhancements for the web and CARTO basemaps._
+
 ### [Adobe Color](https://color.adobe.com/create/color-wheel/)
 _Tool for creating and customizing color palettes_
 
