@@ -21,5 +21,6 @@
 * Dossier/Visual crossing updates
 * Diplomacy Center Mapathon
 * Cyclone Idai
+* Angola data request
 * Tanzania map request
 * ECT data request [general SOP]
