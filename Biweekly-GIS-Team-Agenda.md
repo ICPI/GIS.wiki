@@ -16,3 +16,10 @@
 * South Sudan
 * Ukraine engagement
 * Agent-based model work in Cote d’Ivoire
+
+**March 29, 2019**
+* Dossier/Visual crossing updates
+* Diplomacy Center Mapathon
+* Cyclone Idai
+* Tanzania map request
+* ECT data request [general SOP]
