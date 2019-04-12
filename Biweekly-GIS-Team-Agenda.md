@@ -26,7 +26,6 @@
 * ECT data request [general SOP]
 
 **April 12, 2019**
-* Dossier/Visual crossing updates
 * Panorama Style Guide
 * Angola data request
 * Cote d'Ivoire map request
