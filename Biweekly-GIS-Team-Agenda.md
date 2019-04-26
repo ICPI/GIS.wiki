@@ -31,3 +31,8 @@
 * Cote d'Ivoire map request
 * April facility snapshot
 * UNAIDS Reference Group meeting, May 8-10
+
+**April 26, 2019**
+* ZenDesk review
+* Data management: Côte d'Ivoire Health Districts, Eswatini facilites, Ethiopia facilities and woreda 
+* Map requests: Côte d'Ivoire, Kenya, and Nigeria
