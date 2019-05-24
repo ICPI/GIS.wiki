@@ -45,7 +45,7 @@
 *  VisualCrossing update strategy
 
 *Routine Analytics & System Development*
-*  Panorama and Training exchange platform
+*  VisualCrossing mapping and Training exchange platform
 
 *Spatial Analysis for Program Development*
 *  UNAIDS Reference Group Meeting update
