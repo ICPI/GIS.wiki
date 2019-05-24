@@ -40,7 +40,9 @@
 **May 24, 2019**
 
 *Spatial Data Management*
-*  Cote d'Ivoire health districts, DRC provinces, Eswatini, Botswana districts, VisualCrossing
+*  Cote d'Ivoire health districts, DRC provinces, Eswatini, Botswana districts
+*  New places: Brazil, Burkina Faso, Liberia, Mali, Nepal, Senegal, Sierra Leone, Togo 
+*  VisualCrossing update strategy
 
 *Routine Analytics & System Development*
 *  Panorama and Training exchange platform
