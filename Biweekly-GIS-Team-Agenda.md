@@ -34,5 +34,17 @@
 
 **April 26, 2019**
 * ZenDesk review
-* Data management: Côte d'Ivoire Health Districts, Eswatini facilites, Ethiopia facilities and woreda 
+* Data management: Côte d'Ivoire Health Districts, Eswatini facilites, Ethiopia facilities, zones, and woreda 
 * Map requests: Côte d'Ivoire, Kenya, and Nigeria
+
+**May 24, 2019**
+
+*Spatial Data Management*
+*  Cote d'Ivoire health districts, DRC provinces, Eswatini, Botswana districts, VisualCrossing
+
+*Routine Analytics & System Development*
+*  Panorama and Training exchange platform
+
+*Spatial Analysis for Program Development*
+*  UNAIDS Reference Group Meeting update
+*  Shapefile sharing, AGOL, and coding systems
