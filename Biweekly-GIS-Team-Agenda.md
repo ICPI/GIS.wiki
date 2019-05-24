@@ -42,7 +42,7 @@
 *Spatial Data Management*
 *  Cote d'Ivoire health districts, DRC provinces, Eswatini, Botswana districts
 *  New places: Brazil, Burkina Faso, Liberia, Mali, Nepal, Senegal, Sierra Leone, Togo 
-*  VisualCrossing update strategy
+*  Panorama update strategy - DATIM issues
 
 *Routine Analytics & System Development*
 *  VisualCrossing mapping and Training exchange platform
