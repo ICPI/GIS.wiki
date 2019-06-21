@@ -50,3 +50,15 @@
 *Spatial Analysis for Program Development*
 *  UNAIDS Reference Group Meeting update
 *  Shapefile sharing, AGOL, and coding systems
+
+**June 21, 2019**
+
+*Spatial Data Management*
+*  Cote d'Ivoire health districts, DRC provinces, Eswatini, Botswana districts, etc.
+*  New places: Brazil, Burkina Faso, Liberia, Mali, Nepal, Senegal, Sierra Leone, Togo 
+*  Shapefile sharing and coding systems
+
+*Routine Analytics & System Development*
+*  VisualCrossing mapping
+
+*Spatial Analysis for Program Development*
