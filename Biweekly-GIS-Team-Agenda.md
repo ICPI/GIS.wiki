@@ -62,3 +62,8 @@
 *  VisualCrossing mapping
 
 *Spatial Analysis for Program Development*
+
+**July 5, 2019**
+*Conferences*
+*  Esri UC -  [List of Health and Human Services Events and Activities](https://community.esri.com/docs/DOC-13195-health-and-human-services-events-and-activities-uc-2019-flier?adbsc=social2777261&adbid=1146433442592116736&adbpl=tw&adbpr=97034609)
+
