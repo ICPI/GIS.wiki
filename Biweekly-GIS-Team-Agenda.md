@@ -71,11 +71,6 @@
 *Spatial Data Management*
 *  Consolidated Guidance
 *  Shapefile sharing and coding systems
-*  DATIM maps: Cote d'Ivoire health districts, DRC provinces, etc.
-*  New places: Brazil, Burkina Faso, Liberia, Mali, Nepal, Senegal, Sierra Leone, Togo 
-
-*Routine Analytics & System Development*
-*  VisualCrossing mapping
 
 *Spatial Analysis for Program Development*
 *  Denominators support
