@@ -67,3 +67,13 @@
 *Conferences*
 *  Esri UC -  [List of Health and Human Services Events and Activities](https://community.esri.com/docs/DOC-13195-health-and-human-services-events-and-activities-uc-2019-flier?adbsc=social2777261&adbid=1146433442592116736&adbpl=tw&adbpr=97034609)
 
+*Spatial Data Management*
+*  DATIM maps: Cote d'Ivoire health districts, DRC provinces, etc.
+*  New places: Brazil, Burkina Faso, Liberia, Mali, Nepal, Senegal, Sierra Leone, Togo 
+*  Shapefile sharing and coding systems
+
+*Routine Analytics & System Development*
+*  VisualCrossing mapping
+
+*Spatial Analysis for Program Development*
+*  Denominators support
