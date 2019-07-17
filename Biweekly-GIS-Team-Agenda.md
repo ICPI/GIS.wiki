@@ -75,3 +75,12 @@
 
 *Spatial Analysis for Program Development*
 *  Denominators support
+
+
+
+**July 19, 2019**
+
+*Admin*
+* Welcome new GISers, Tim & Keifer
+* workplan review
+* fact sheet review & update
