@@ -82,5 +82,8 @@
 
 *Admin*
 * Welcome new GISers, Tim & Keifer
-* workplan review
-* fact sheet review & update
+* Workplan review
+* Fact sheet review & update
+
+*Spatial Analysis for Program Development*
+* Lab optimization analysis
