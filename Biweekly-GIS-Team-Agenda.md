@@ -87,6 +87,7 @@
 
 *Spatial Data Management*
 * PEPFAR/MoH Data alignment - facility coordinates
+* DATIM and polygon completeness
  
 *Spatial Analysis for Program Development*
 * Lab optimization analysis
