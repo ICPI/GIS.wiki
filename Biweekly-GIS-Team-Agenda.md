@@ -92,3 +92,16 @@
 *Spatial Analysis for Program Development*
 * Lab optimization analysis
   > As PEPFAR considers the use of point of care (POC) instruments for both VL and EID; there is a need for country teams to conduct laboratory network optimization (if not yet done) to ensure appropriate procurement and placement of both conventional and POC instruments through reagent rental or All-inclusive approaches. - FY2019 COP Guidance, page 57
+
+
+**August 16, 2019**
+
+*Spatial Data Management*
+* DATIM and polygon completeness status
+* Ethiopia completion
+* Zambia outreach
+* Open issues in GitHub
+* UNAIDS coordination and metadata updates
+
+*Routine Analytics & System Development*
+* Panorama
