@@ -105,3 +105,21 @@
 
 *Routine Analytics & System Development*
 * Panorama
+
+
+**November 8, 2019**
+
+*Admin*
+* Routine call calendar update
+
+*Routine Analytics & System Development*
+* Mapping dossier update
+
+*Spatial Data Management*
+* DATIM and polygon completeness - UNAIDS and MoH alignment
+  >Mozambique, Uganda, Kenya, etc.
+* SQUAD review
+ 
+*Spatial Analysis for Program Development*
+* Facility-level urban/rural classification
+* TX_CURR volume proximity analysis: COP guidance and maps
