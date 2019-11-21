@@ -123,3 +123,8 @@
 *Spatial Analysis for Program Development*
 * Facility-level urban/rural classification
 * TX_CURR volume proximity analysis: COP guidance and maps
+
+**November 22, 2019**
+
+*Admin*
+*Ed to create a GIS POC List by reaching out to Country Team SI POCs 
