@@ -135,7 +135,7 @@
 
 *Spatial Data Management*
 * DATIM and polygon completeness - UNAIDS and MoH alignment
-  >Kenya
+  >Kenya and Ethiopia
 
 *Spatial Analysis for Program Development*
 * TX_CURR volume proximity analysis: COP guidance and maps
