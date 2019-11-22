@@ -128,3 +128,15 @@
 
 *Admin*
 * Ed to create a GIS POC List by reaching out to Country Team SI POCs 
+
+*Routine Analytics & System Development*
+* Mapping dossier update
+* South Sudan PEPFAR-supported and non PEPFAR-supported
+
+*Spatial Data Management*
+* DATIM and polygon completeness - UNAIDS and MoH alignment
+  >Kenya
+
+*Spatial Analysis for Program Development*
+* TX_CURR volume proximity analysis: COP guidance and maps
+* Facility-level urban/rural classification
