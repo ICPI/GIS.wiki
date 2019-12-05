@@ -140,3 +140,18 @@
 *Spatial Analysis for Program Development*
 * TX_CURR volume proximity analysis: COP guidance and maps
 * Facility-level urban/rural classification
+
+**December 6, 2019**
+
+*Admin*
+* GIS POC List
+
+*Routine Analytics & System Development*
+* Mapping dossier update - feedback so far
+
+*Spatial Data Management*
+* DATIM and polygon completeness - UNAIDS and MoH alignment
+  >Kenya and Ethiopia update
+
+*Spatial Analysis for Program Development*
+* Facility-level urban/rural classification recap
