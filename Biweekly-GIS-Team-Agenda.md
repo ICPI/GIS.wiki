@@ -155,3 +155,18 @@
 
 *Spatial Analysis for Program Development*
 * Facility-level urban/rural classification recap
+
+**January 17, 2020**
+
+*Admin*
+* GIS POC List
+
+*Routine Analytics & System Development*
+* KP subnat data in Spotlight, possible data governance update
+
+*Spatial Data Management*
+* MoH Alignment points
+* Polygon completeness check in
+
+*Spatial Analysis for Program Development*
+* Tanzania PEPFAR-MoH Alignment assessment 
