@@ -170,3 +170,20 @@
 
 *Spatial Analysis for Program Development*
 * Tanzania PEPFAR-MoH Alignment assessment 
+
+**March 13, 2020**
+
+*Admin*
+* GIS POC List
+* GIS Cluster 2020 Workplan
+* ICPI Retreat April
+
+*Routine Analytics & System Development*
+* Any MoH or UNAIDS updates?
+
+*Spatial Data Management*
+* Polygon completeness check in
+* Botswana health facilities update
+* Namibia district geography update
+
+*Spatial Analysis for Program Development*
