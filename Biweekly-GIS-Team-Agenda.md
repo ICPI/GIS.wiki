@@ -175,6 +175,7 @@
 
 *Admin*
 * GIS POC List
+* GIS Cluster Document Review
 * GIS Cluster 2020 Workplan
 * ICPI Retreat April
 
