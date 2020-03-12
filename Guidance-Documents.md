@@ -6,7 +6,7 @@ managers, technical specialists, and decision makers.”_
 ### [Master facility list resource package: Guidance for countries wanting to strengthen their MFL](http://www.who.int/healthinfo/country_monitoring_evaluation/mfl/en/)
 _This package describes the elements needed to have a functional MFL, including a governance structure, a comprehensive and up-to-date facility list, and a software platform._
 
-### [DHIS2 as a common geo-registry](https://drive.google.com/file/d/1T9LNx-jrfd7VgCUQUXkbiJ9ypMKvhq3l/view)
+### [DHIS2 as a common geo-registry](https://healthgeolab.net/DOCUMENTS/Guidance_Common_Geo-registry_Ve1.pdf)
 _The University of Oslo and the Health GeoLab Collaborative, with the support of the Asian Development Bank, arranged a 3-day workshop to look at how geography (location, extent, hierarchies and relationships) and time (changes over time in administrative divisions, services, operating status and ownerships of facilities) are currently integrated into DHIS2, including its data model. The aim was to identify gaps and technical requirements for the further enhancement of DHIS2 as a platform to serve as a common geo-registry that includes different master lists starting with the Master Facility List (MFL). The above link is a guidance document developed as part of this effort._
 
 ### [Using Geospatial Analysis to Inform Decision Making in Targeting Health Facility-Based Programs: A Guidance Document](http://www.cpc.unc.edu/measure/publications/ms-14-88)
