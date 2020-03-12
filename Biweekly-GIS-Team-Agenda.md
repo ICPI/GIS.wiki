@@ -175,16 +175,17 @@
 
 *Admin*
 * GIS POC List
-* GIS Cluster Document Review
+* Spatial Data Lifecyle document
 * GIS Cluster 2020 Workplan
 * ICPI Retreat April
 
 *Routine Analytics & System Development*
-* Any MoH or UNAIDS updates?
+* Q2 Panorama Map Dossier
 
 *Spatial Data Management*
 * Polygon completeness check in
 * Botswana health facilities update
 * Namibia district geography update
+* MoH or UNAIDS updates
 
 *Spatial Analysis for Program Development*
