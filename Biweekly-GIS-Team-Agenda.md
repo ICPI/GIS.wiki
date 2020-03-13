@@ -190,3 +190,4 @@
 
 *Spatial Analysis for Program Development*
 * GIS Content on DATIM Support
+* Proximity analysis
