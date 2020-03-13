@@ -15,9 +15,10 @@ _Tableau is a propriety business intelligence tool that enables users to create 
 
 ### [R](https://www.r-project.org/), [RStudio](https://www.rstudio.com/), & [R Shiny](https://www.rstudio.com/products/shiny/)
 _R is programming language and free software environment for statistical computing and graphics. Other relevant pieces of the R environment are: RStudio, which makes using R easier; and R Shiny supports interactive web visualizations. For those with knowledge of the R language and/or interest to learn can visit the following mapping examples:_
-*  [Show Me Shiny - Gallery of Maps](https://www.showmeshiny.com/category/visualization/maps/)
-*  [Spatial.ly - Mapping with R](http://spatial.ly/r/)
-*  [Reproducible Research - Making Maps with R](http://eriqande.github.io/rep-res-web/lectures/making-maps-with-R.html)
+*  [Anderson, E. (2014) - Making Maps with R](http://eriqande.github.io/rep-res-web/lectures/making-maps-with-R.html)
+*  [Engel, C. (2019) - Using Spatial Data with R](https://cengel.github.io/R-spatial/)
+*  [Brundson, C. & Comber, L. (2019)  - Code for An Introduction to Spatial Analysis and Mapping in R 2nd edition](https://bookdown.org/lexcomber/brunsdoncomber2e/)
+*  [Bartlein, P. (2019) - Geographic Data Analysis](https://pjbartlein.github.io/GeogDataAnalysis/)
 
 ### [ScapeToad Cartograms](https://scapetoad.choros.ch/) & [QGIS Cartograms](http://learngis.uk/creating-cartograms-with-qgis-2-18/) 
 _The above linked tools facilitate the creation of contiguous cartograms. Continuous cartograms "distort the geometry of geographical regions in proportion to the data value associated with that region. So the larger the value, the more distorted and enlarged the region’s area is." (definition sourced from dataviscatalogue.com)_
