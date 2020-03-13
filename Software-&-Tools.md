@@ -1,8 +1,8 @@
 ### [DATIM Maps App](https://www.datim.org/dhis-web-commons/security/login.action)
-_DATIM is a system internal to PEPFAR, built on dhis2, that allows users to access, analyze, and download PEPFAR-collected data. The [GIS Map App](https://docs.dhis2.org/2.29/en/end-user/html/using_maps.html) facilitates creation of basic maps based on these data. DATIM access is only available to PEPFAR implementing partners and USG staff supporting PEPFAR._ 
+_DATIM is a system internal to PEPFAR, built on dhis2, that allows users to access, analyze, and download PEPFAR-collected data. The [GIS Map App](https://docs.dhis2.org/2.30/en/end-user/html/using_maps.html) facilitates creation of basic maps based on these data. DATIM access is only available to PEPFAR implementing partners and USG staff supporting PEPFAR._ 
 
-### [Panorama Map Viewer](https://pepfar-panorama.org/pepfarlanding/#/login)
-_Panorama is another system internal to PEPFAR, which is built on a business intelligence tool called MicroStrategy. Panorama includes a map viewer for viewing PSNU-level and facility-level data. Panorama is only available to USG staff supporting PEPFAR. Those external to the PEPFAR program can visit the public version of Panorama, called [Panorama Spotlight.](https://data.pepfar.net/quarterlyData/)_ 
+### [Panorama Mapping Dossier](https://pepfar-panorama.org/pepfarlanding/#/login)
+_Panorama is another system internal to PEPFAR, which is built on a business intelligence tool called MicroStrategy. Panorama includes a mapping dossier which provides geographic visualizations of testing, treatment, and viral load suppresion indicators at the subnational and facility levels. Panorama is only available to USG staff supporting PEPFAR. Those external to the PEPFAR program can visit the public version of Panorama, called [Panorama Spotlight.](https://data.pepfar.net/quarterlyData/)_ 
 
 ### [ArcGIS Desktop](https://www.arcgis.com/features/index.html) & [ArcGIS Online](https://www.arcgis.com/home/index.html)
 _ArcGIS products are proprietary geospatial software developed by Esri. The two primary desktop applications they offer are ArcMap and ArcGIS Pro. ArcGIS Online is Esri's cloud-based mapping platform._
