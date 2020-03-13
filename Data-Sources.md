@@ -10,14 +10,17 @@ _For GPWv4, population input data are collected at the most detailed spatial res
 ### [World Pop](http://www.worldpop.org.uk/)
 _New data sources and recent methodological advances made by the WorldPop program now provide high resolution, open and contemporary data on human population distributions, allowing accurate measurement of local population distributions, compositions, characteristics, growth and dynamics, across national and regional scales._ 
 
-### [Malaria Atlas Project](https://map.ox.ac.uk/)
-_The Malaria Atlas Project (MAP) brings together a global network of researchers with expertise in a wide range of disciplines, from public health to mathematics, geography, and epidemiology. There are two newly available global data sets of interest: [Global Friction Surface 2015 and Accessibility to Cities 2015](https://map.ox.ac.uk/research-project/accessibility_to_cities/)._
+### [Malaria Atlas Project](https://malariaatlas.org/)
+_The Malaria Atlas Project (MAP) brings together a global network of researchers with expertise in a wide range of disciplines, from public health to mathematics, geography, and epidemiology. There are two newly available global data sets of interest: [Global Friction Surface 2015 and Accessibility to Cities 2015](https://malariaatlas.org/research-project/accessibility_to_cities/)._
 
 ### [DHS Spatial Data Repository](https://spatialdata.dhsprogram.com/home/)
 _The Spatial Data Repository provides geographically-linked health and demographic data from The DHS Program. Key resources include survey boundaries, indicator data, modeled surfaces, and geospatial covariates._
 
 ### [AidData GeoQuery](http://geoquery.org/)
-_GeoQuery provides access to integrated satellite, conflict, aid, economic, health and more subnational data. In addition, users can access [global administrative boundaries](http://geoquery.org/breaking-boundaries/), a data set they update annually._
+_GeoQuery provides access to integrated satellite, conflict, aid, economic, health and more subnational data. In addition, users can access [global administrative boundaries](https://www.geoboundaries.org/), a data set they update annually._
 
 ### [GADM](http://gadm.org/)
 _GADM is database of Global Administrative Areas. They seek to provide boundary files for the administrative areas of all countries, at all levels of sub-division._
+
+### [IHME - Local Burden of Disease](http://www.healthdata.org/node/5967)
+_The Local Burden of Disease project at IHME aims to produce estimates of health outcomes and related measures that cover entire continents, but to do so at a granular, local resolution._
