@@ -191,3 +191,21 @@
 *Spatial Analysis for Program Development*
 * GIS Content on DATIM Support
 * Proximity analysis
+
+**March 27, 2020**
+
+*Admin*
+* GIS POC List
+* Spatial Data Lifecyle document - comments due Monday COB
+* GIS Cluster 2020 Workplan
+* ICPI Retreat April
+
+*Routine Analytics & System Development*
+* Panorama Map Dossier process
+
+*Spatial Data Management*
+* Polygon completeness check in
+
+*Spatial Analysis for Program Development*
+* GIS Content on DATIM Support
+* Proximity analysis
