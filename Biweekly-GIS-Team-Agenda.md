@@ -1,3 +1,16 @@
+**April 10, 2020**
+
+*Admin*
+* Spatial Data Lifecyle document
+* GIS Cluster 2020 Workplan
+
+*Routine Analytics & System Development*
+* Panorama Map Dossier process
+  1.  Outreach to other teams for requirements to add maps to existing Map Dossier
+  1.  Outreach to other teams to offer support to add maps to existing/new dossiers
+  1.  Documentation/training on how to use published dossier maps
+  1.  Documentation on how to make maps in dossiers
+
 **March 27, 2020**
 
 *Admin*
