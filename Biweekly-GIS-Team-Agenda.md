@@ -1,3 +1,15 @@
+**April 24, 2020**
+
+*Admin*
+* Spatial Data Lifecyle document - waiting on clearance process
+
+*Routine Analytics & System Development*
+* Panorama Map Dossier process
+
+*Spatial Data Management*
+* Polygon dirt: https://www.datim.org/api/sqlViews/QlHH2ldCOOg/data.html+css
+* Polygon completeness check in: Ethiopia woreda, Ethiopia zones, Haiti communes, Haiti districts, Liberia Districts, Liberia counties, Mali regions, Mali cercles, Togo region, Togo districts
+
 **April 10, 2020**
 
 *Admin*
