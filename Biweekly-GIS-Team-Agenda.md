@@ -4,7 +4,7 @@
 *Spatial Data Management*
 * Polygon dirt: https://www.datim.org/api/sqlViews/QlHH2ldCOOg/data.html+css
 * Polygon completeness check in: Brazil states, Eswatini region, Eswatini tinkhundla, Namibia district, Namibia region, Senegal regions, Zambia district, Zimbabwe district, Zimbabwe province
-* Topology in QGIS and Mapshaper (Nate)
+* Topology in QGIS and [Mapshaper](https://mapshaper.org/) (Nate)
 
 **April 24, 2020**
 
