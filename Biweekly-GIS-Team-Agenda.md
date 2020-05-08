@@ -1,6 +1,9 @@
 *Admin*
 * Spatial Data Lifecyle document - waiting on clearance process
 
+*Routine Analytics & System Development*
+* Panorama Map Dossier process: COB Monday May 18th deadline for content developers
+
 *Spatial Data Management*
 * Polygon dirt: https://www.datim.org/api/sqlViews/QlHH2ldCOOg/data.html+css
 * Polygon completeness check in: Brazil states, Eswatini region, Eswatini tinkhundla, Namibia district, Namibia region, Senegal regions, Zambia district, Zimbabwe district, Zimbabwe province
