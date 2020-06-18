@@ -1,3 +1,17 @@
+**June 19th, 2020**
+
+*Admin*
+* Spatial Data Lifecyle document Updates
+* ICPI Retreat Readout + Feedback
+
+*Routine Analytics & System Development*
+* Panorama Map Dossier Updates
+
+*Spatial Data Management*
+* Lesotho Health Facilities Audit 
+
+**May, 2020**
+
 *Admin*
 * Spatial Data Lifecyle document - waiting on clearance process
 
