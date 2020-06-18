@@ -1,14 +1,16 @@
 **June 19th, 2020**
 
 *Admin*
-* Spatial Data Lifecyle document Updates
+* Spatial Data Lifecyle document update
 * ICPI Retreat Readout + Feedback
 
 *Routine Analytics & System Development*
-* Panorama Map Dossier Updates
+* Panorama Map Dossier Kickoff
+* Visual Crossing polygon update
 
 *Spatial Data Management*
-* Lesotho Health Facilities Audit 
+* Lesotho Health Facilities Audit
+* Geospatial Data Act of 2018 
 
 **May, 2020**
 
