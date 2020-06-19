@@ -33,7 +33,7 @@ CDC's List of COVID-19 Cumulative Death Forecasts: https://apl.esri.com/jg/Compa
 * National Governors Association (NGA) COVID-19 State and Territory Action Tracker: https://nga2.maps.arcgis.com/apps/MapSeries/index.html?appid=830dd807f53f44988ec2e2238c6829a5
 * USAFacts Coronavirus Locations: COVID-19 Map by County and State: https://usafacts.org/visualizations/coronavirus-covid-19-spread-map/
 * HHS Think Cultural Health Progress of Mandatory Cultural Competency Training Across US: https://thinkculturalhealth.hhs.gov/clas/clas-tracking-map
-Our World in Data COVID-19 Open Data Portal: https://github.com/beoutbreakprepared/nCoV2019
+* Our World in Data COVID-19 Open Data Portal: https://github.com/beoutbreakprepared/nCoV2019
 
 **May, 2020**
 
