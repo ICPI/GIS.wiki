@@ -12,7 +12,7 @@
 * Lesotho Health Facilities Audit
 * Geospatial Data Act of 2018 
 
-6/19
+*Show & Tell*
 
 Announcements: 
 * QGIS - Latest Release 6/19: https://www.qgis.org/en/site/getinvolved/development/roadmap.html
