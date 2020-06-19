@@ -2,21 +2,21 @@
 
 *Admin*
 * Spatial Data Lifecyle document update
-* * DPs will receive document on Monday and review for clearance over the following week 
+> DPs will receive document on Monday and review for clearance over the following week 
 * ICPI Retreat Readout + Feedback
-* * Limited discussion of GIS. Other clusters describe challenges with collaborating across clusters. Not just a GIS Team issue.
+> Limited discussion of GIS. Other clusters describe challenges with collaborating across clusters. Not just a GIS Team issue.
 
 *Routine Analytics & System Development*
 * Panorama Map Dossier Kickoff
-* * Progress may be tracked here: https://github.com/ICPI/GIS/issues/87
+>  Progress may be tracked here: https://github.com/ICPI/GIS/issues/87
 * Visual Crossing polygon update
-* * A new polygon set exists in draft form. It reflects additional detail in the West Africa region and some improved topology across the program.
+> A new polygon set exists in draft form. It reflects additional detail in the West Africa region and some improved topology across the program.
 
 *Spatial Data Management*
 * Lesotho Health Facilities Audit
-* * Some health facilites don't appear where they should according to the hierarchy. Kief is reviewing SQUAD output and assessing how many coordinate pairs are problematic.
+> Some health facilites don't appear where they should according to the hierarchy. Kief is reviewing SQUAD output and assessing how many coordinate pairs are problematic.
 * Geospatial Data Act of 2018 
-* * Nate a call organized by the Office of the Geographer and Global Issues. One of the main agenda items was the Geospatial Data Act of 2018. The act concerns coordinated use, sharing, and dissemination of geospatial data across the federal government. State Department efforts to achieve and maintain compliance with the act provide opportunities for S/GAC to align with other State initiatives.
+> Nate attended a call organized by the Office of the Geographer and Global Issues. One of the main agenda items was the Geospatial Data Act of 2018. The act concerns coordinated use, sharing, and dissemination of geospatial data across the federal government. State Department efforts to achieve and maintain compliance with the act provide opportunities for S/GAC to align with other State initiatives.
 
 *Show & Tell*
 
