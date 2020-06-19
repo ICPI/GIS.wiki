@@ -23,7 +23,7 @@ Conferences:
 * 6/23 & 6/24 - OpenJSWorld: https://events.linuxfoundation.org/openjs-world/program/schedule/
 * 7/4 & 7/5: State of The Map: https://2020.stateofthemap.org/programme/
 * 7/6 - 7/10: 23rd International AIDS Conference: https://www.aids2020.org/
-* 7/13 - 7/16: Esri User Conference
+* 7/13 - 7/16: Esri User Conference: https://www.esri.com/en-us/about/events/uc/overview
 
 Resources: 
 * PostGIS Free Online Training: https://learn.crunchydata.com/
