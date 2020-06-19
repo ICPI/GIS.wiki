@@ -24,11 +24,12 @@ Conferences:
 * 7/4 & 7/5: State of The Map: https://2020.stateofthemap.org/programme/
 * 7/6 - 7/10: 23rd International AIDS Conference: https://www.aids2020.org/
 * 7/13 - 7/16: Esri User Conference: https://www.esri.com/en-us/about/events/uc/overview
+* 7/17: QGIS North America 2020 Virtual Conference: https://wiki.osgeo.org/wiki/QGIS_North_America_2020
 
 Resources: 
 * PostGIS Free Online Training: https://learn.crunchydata.com/
 * ArcGIS Global COVID-19 Application Index: https://www.arcgis.com/apps/opsdashboard/index.html#/a9419e61cb6f4521a15baf78be309b35
-CDC's List of COVID-19 Cumulative Death Forecasts: https://apl.esri.com/jg/CompareForecastModels/index.html
+* CDC's List of COVID-19 Cumulative Death Forecasts: https://apl.esri.com/jg/CompareForecastModels/index.html
 * URISA GISCorps' COVID-19 Testing in the US: https://www.arcgis.com/apps/opsdashboard/index.html#/2967825e76e347b59858d21d7989ede9
 * National Governors Association (NGA) COVID-19 State and Territory Action Tracker: https://nga2.maps.arcgis.com/apps/MapSeries/index.html?appid=830dd807f53f44988ec2e2238c6829a5
 * USAFacts Coronavirus Locations: COVID-19 Map by County and State: https://usafacts.org/visualizations/coronavirus-covid-19-spread-map/
