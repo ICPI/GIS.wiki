@@ -1,7 +1,7 @@
 **August 28th, 2020**
 
 *Admin*
-* Suggestions for GIS core competencies
+* Suggestions for GIS core competencies (PVA split)
 
 *Routine Analytics & System Development*
 * Plan for Pano Mapping Dossier Brownbag
