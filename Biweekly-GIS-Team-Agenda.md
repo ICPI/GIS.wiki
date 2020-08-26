@@ -1,3 +1,29 @@
+**August 28th, 2020**
+
+*Admin*
+* Suggestions for GIS core competencies
+
+*Routine Analytics & System Development*
+* Plan for Pano Mapping Dossier Brownbag
+* Nigeria geographic analysis case study review (sent via listserv)
+
+*Spatial Data Management*
+* SQUAD revisit updates
+
+*Show & Tell*
+
+Announcements: 
+
+Resources: 
+* PostGIS Free Online Training: https://learn.crunchydata.com/
+* ArcGIS Global COVID-19 Application Index: https://www.arcgis.com/apps/opsdashboard/index.html#/a9419e61cb6f4521a15baf78be309b35
+* CDC's List of COVID-19 Cumulative Death Forecasts: https://apl.esri.com/jg/CompareForecastModels/index.html
+* URISA GISCorps' COVID-19 Testing in the US: https://www.arcgis.com/apps/opsdashboard/index.html#/2967825e76e347b59858d21d7989ede9
+* National Governors Association (NGA) COVID-19 State and Territory Action Tracker: https://nga2.maps.arcgis.com/apps/MapSeries/index.html?appid=830dd807f53f44988ec2e2238c6829a5
+* USAFacts Coronavirus Locations: COVID-19 Map by County and State: https://usafacts.org/visualizations/coronavirus-covid-19-spread-map/
+* HHS Think Cultural Health Progress of Mandatory Cultural Competency Training Across US: https://thinkculturalhealth.hhs.gov/clas/clas-tracking-map
+* Our World in Data COVID-19 Open Data Portal: https://github.com/beoutbreakprepared/nCoV2019
+
 **August 12th, 2020**
 
 *Admin*
