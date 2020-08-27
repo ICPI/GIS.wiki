@@ -2,6 +2,7 @@
 
 *Admin*
 * Suggestions for GIS core competencies (PVA split)
+* Nigeria Mapathon Updates
 
 *Routine Analytics & System Development*
 * Plan for Pano Mapping Dossier Brownbag
