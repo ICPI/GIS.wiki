@@ -12,6 +12,11 @@
 *Spatial Data Management*
 * SQUAD revisit updates
 
+*Conference / Training Updates*
+* 9/29 - 10/2: URISA GIS Pro - https://www.urisa.org/gis-pro
+* 10/12 - 10/16: JupyterCon Online - https://jupytercon.com/
+* 10/25 - 10/30: Information Visualization of Geospatial Networks, Flows and Movement (MoVIS) 2020 Workshop - http://move.geog.ucsb.edu/movis2020/
+
 *Show & Tell*
 
 Announcements: 
