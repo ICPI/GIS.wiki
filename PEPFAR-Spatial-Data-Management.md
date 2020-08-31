@@ -1,5 +1,10 @@
 ### [PEPFAR Spatial Data Lifecycle, June 2020](https://www.pepfar.net/sites/icpi/Shared%20Documents/Clusters/Geospatial%20Data/Resources/PEPFAR%20Spatial%20Data%20Lifecycle_2020_Jun.pdf)
-_This document provides information on how PEPFAR data stewards create, receive, and manage spatial data._
+
+_This document provides information on how PEPFAR data stewards create, receive, and manage spatial data. The document's primary objective is to define roles and responsibilities for the creation and management of spatial data in the program. It also does the following:_
+
+* _emphasizes the importance of spatial data quality and completeness in analysis while identifying key ways to improve them;_
+* _offers guidance on how spatial data collected through PEPFAR can strengthen the spatial data infrastructure of partner governments and;_
+* _promotes a stronger GIS community of practice in the program._
 
 ### [PEPFAR-managed Boundary Files](http://www.arcgis.com/home/group.html?id=03fd0317a7b54d6b9a52139ab3b51702#overview)
 _Boundary files used within the PEPFAR program are maintained at HQ with support from the ICPI GIS team, and are what power the maps in both DATIM and Panorama. We work to match the boundary files to the hierarchies country teams enter into DATIM. The files are housed on ArcGIS Online (AGOL) in a group called PEFPAR_ALL. AGOL requires a username and password which is handled by each agency individually._
