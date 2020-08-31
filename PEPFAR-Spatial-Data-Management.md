@@ -1,4 +1,4 @@
-### [PEPFAR Spatial Data Lifecycle](https://www.pepfar.net/OGAC-HQ/icpi/Shared%20Documents/Clusters/Geospatial%20Data/Resources/20180308%20PEPFAR%20Spatial%20Data%20Lifecycle.pdf)
+### [PEPFAR Spatial Data Lifecycle, June 2020](https://www.pepfar.net/sites/icpi/Shared%20Documents/Clusters/Geospatial%20Data/Resources/PEPFAR%20Spatial%20Data%20Lifecycle_2020_Jun.pdf)
 _This document provides information on how PEPFAR data stewards create, receive, and manage spatial data._
 
 ### [PEPFAR-managed Boundary Files](http://www.arcgis.com/home/group.html?id=03fd0317a7b54d6b9a52139ab3b51702#overview)
