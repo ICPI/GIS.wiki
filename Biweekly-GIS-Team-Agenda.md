@@ -1,11 +1,13 @@
 **September 11, 2020**
 
 *Admin*
+* New Landing Page
 
 *Analytics & System Development*
 * Pano Mapping Dossier content for PVA
 
 *Spatial Data Management*
+* Healthsites.io
 * SQUAD update
 
 *Conference / Training Updates*
