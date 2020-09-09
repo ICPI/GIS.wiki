@@ -1,10 +1,11 @@
 **September 11, 2020**
 
 *Admin*
-* New Potential GIS Cluster Landing Page
+* Submissions to Weekly In-Brief 
 
 *Analytics & System Development*
 * Pano Mapping Dossier content for PVA
+* New Potential GIS Cluster Landing Page
 
 *Spatial Data Management*
 * Healthsites.io
