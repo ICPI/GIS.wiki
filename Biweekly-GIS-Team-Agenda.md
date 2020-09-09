@@ -3,7 +3,7 @@
 *Admin*
 
 *Analytics & System Development*
-* Plan for Pano Mapping Dossier Brownbag
+* Pano Mapping Dossier content for PVA
 
 *Spatial Data Management*
 * SQUAD update
