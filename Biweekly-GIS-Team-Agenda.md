@@ -1,3 +1,26 @@
+**September 25, 2020**
+
+*Admin*
+* Submissions to Weekly In-Brief 
+* GIS Workplan Update
+* Geoweek Mapathons
+
+*Analytics & System Development*
+* Mapping Dossier PVA Update
+* GIS Cluster Landing Page Update
+
+*Spatial Data Management*
+* Healthsites.io
+* SQUAD Update
+  * SQUAD Brownbag (10/05)
+
+*Conference / Training Updates*
+* 9/29 - 10/2: URISA GIS Pro - https://www.urisa.org/gis-pro
+* 10/12 - 10/16: JupyterCon Online - https://jupytercon.com/
+* 10/19 - 10/23: Spatial Data Science Conference - https://spatial-data-science-conference.com/
+* 10/25 - 10/30: Information Visualization of Geospatial Networks, Flows and Movement (MoVIS) 2020 Workshop - http://move.geog.ucsb.edu/movis2020/
+
+
 **September 11, 2020**
 
 *Admin*
@@ -16,6 +39,7 @@
 * 10/12 - 10/16: JupyterCon Online - https://jupytercon.com/
 * 10/19 - 10/23: Spatial Data Science Conference - https://spatial-data-science-conference.com/
 * 10/25 - 10/30: Information Visualization of Geospatial Networks, Flows and Movement (MoVIS) 2020 Workshop - http://move.geog.ucsb.edu/movis2020/
+
 
 **August 28th, 2020**
 
