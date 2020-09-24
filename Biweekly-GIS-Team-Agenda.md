@@ -13,6 +13,7 @@
 * Healthsites.io
 * SQUAD Update
   * SQUAD Brownbag (10/05)
+  * SQUAD show and tell (Nate)
 
 *Conference / Training Updates*
 * 9/29 - 10/2: URISA GIS Pro - https://www.urisa.org/gis-pro
