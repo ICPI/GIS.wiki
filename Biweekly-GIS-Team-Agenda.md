@@ -6,8 +6,8 @@
 * Geoweek Mapathons - (Nov 15-21, 2020) https://osmgeoweek.org/
 
 *Analytics & System Development*
-* Mapping Dossier PVA Update
-* GIS Cluster Landing Page Update
+* Mapping Dossier PVA Update https://github.com/ICPI/GIS/issues/97
+* GIS Cluster Landing Page Update https://github.com/ICPI/GIS/issues/96
 
 *Spatial Data Management*
 * Healthsites.io
