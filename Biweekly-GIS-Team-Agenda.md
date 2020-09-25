@@ -3,7 +3,7 @@
 *Admin*
 * Submissions to Weekly In-Brief 
 * GIS Workplan Update
-* Geoweek Mapathons
+* Geoweek Mapathons - https://osmgeoweek.org/
 
 *Analytics & System Development*
 * Mapping Dossier PVA Update
