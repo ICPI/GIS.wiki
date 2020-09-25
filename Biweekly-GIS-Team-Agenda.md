@@ -3,7 +3,7 @@
 *Admin*
 * Submissions to Weekly In-Brief 
 * GIS Workplan Update
-* Geoweek Mapathons - https://osmgeoweek.org/
+* Geoweek Mapathons - (Nov 15-21, 2020) https://osmgeoweek.org/
 
 *Analytics & System Development*
 * Mapping Dossier PVA Update
