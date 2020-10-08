@@ -1,3 +1,21 @@
+**October 9, 2020**
+
+*Admin*
+* Denom/SIMS/GIS workplans - DAQ
+
+*Analytics & System Development*
+* TB and spatial analytics
+* Labs in DATIM
+
+*Spatial Data Management*
+* SQUAD Update
+  * OU updates  
+  
+*Conference / Training Updates*
+* 10/12 - 10/16: JupyterCon Online - https://jupytercon.com/
+* 10/19 - 10/23: Spatial Data Science Conference - https://spatial-data-science-conference.com/
+* 10/25 - 10/30: Information Visualization of Geospatial Networks, Flows and Movement (MoVIS) 2020 Workshop - http://move.geog.ucsb.edu/movis2020/
+
 **September 25, 2020**
 
 *Admin*
