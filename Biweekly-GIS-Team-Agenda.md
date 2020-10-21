@@ -1,3 +1,21 @@
+**October 23, 2020**
+
+*Admin*
+
+*Analytics & System Development*
+* R Studio Connect
+
+*Spatial Data Management*
+* SQUAD Update
+  * OU updates  
+  
+*Conference / Training Updates*
+* 10/25 - 10/30: Information Visualization of Geospatial Networks, Flows and Movement (MoVIS) 2020 Workshop - http://move.geog.ucsb.edu/movis2020/
+
+*Backlog*
+* Mapping Dossier PVA Update https://github.com/ICPI/GIS/issues/97
+* GIS Cluster Landing Page Update https://github.com/ICPI/GIS/issues/96
+
 **October 9, 2020**
 
 *Admin*
