@@ -12,7 +12,10 @@
 * Uganda district update - https://github.com/ICPI/GIS/issues/49
   
 *Conference / Training Updates*
+* 10/24 - 10/28: American Public Health Association 2020 (Virtual) - https://www.apha.org/events-and-meetings/annual
 * 10/25 - 10/30: Information Visualization of Geospatial Networks, Flows and Movement (MoVIS) 2020 Workshop - http://move.geog.ucsb.edu/movis2020/
+* 10/27 - 10/30: Esri Infrastructure Management & GIS Conference - https://www.esri.com/en-us/about/events/imgis/overview
+* 11/18: GIS Day - https://www.gisday.com/en-us/overview
 * 11/16 - 11/21: Geography Awareness Week - https://osmgeoweek.org/
 
 *Backlog*
