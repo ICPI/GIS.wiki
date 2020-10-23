@@ -11,6 +11,7 @@
   
 *Conference / Training Updates*
 * 10/25 - 10/30: Information Visualization of Geospatial Networks, Flows and Movement (MoVIS) 2020 Workshop - http://move.geog.ucsb.edu/movis2020/
+* 11/16 - 11/21: Geography Awareness Week - https://osmgeoweek.org/
 
 *Backlog*
 * Mapping Dossier PVA Update https://github.com/ICPI/GIS/issues/97
