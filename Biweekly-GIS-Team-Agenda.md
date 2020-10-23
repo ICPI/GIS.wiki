@@ -36,6 +36,7 @@
 * 10/12 - 10/16: JupyterCon Online - https://jupytercon.com/
 * 10/19 - 10/23: Spatial Data Science Conference - https://spatial-data-science-conference.com/
 * 10/25 - 10/30: Information Visualization of Geospatial Networks, Flows and Movement (MoVIS) 2020 Workshop - http://move.geog.ucsb.edu/movis2020/
+* 10/27 - 10/30: Esri Infrastructure Management & GIS Conference - https://www.esri.com/en-us/about/events/imgis/overview 
 
 *Backlog*
 * Mapping Dossier PVA Update https://github.com/ICPI/GIS/issues/97
