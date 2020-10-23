@@ -7,7 +7,9 @@
 
 *Spatial Data Management*
 * SQUAD Update
-  * OU updates  
+  * OU updates
+* Ethiopia woreda update - https://github.com/ICPI/GIS/issues/109
+* Uganda district update - https://github.com/ICPI/GIS/issues/49
   
 *Conference / Training Updates*
 * 10/25 - 10/30: Information Visualization of Geospatial Networks, Flows and Movement (MoVIS) 2020 Workshop - http://move.geog.ucsb.edu/movis2020/
