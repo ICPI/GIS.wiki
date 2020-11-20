@@ -10,6 +10,7 @@
 *Spatial Data Management*
 * [ICPI SQUAD talk](https://pepfar.sharepoint.com/:f:/r/sites/ICPI/Products/Training%20and%20Webinars/2020/ICPI%20Inbrief_GIS_SQUAD_20201009?csf=1&web=1)
 * Uganda district update - https://github.com/ICPI/GIS/issues/49
+* Governance Questions -- lat/long access for service delivery IPs; does RBAC allow them to hit lat/long API?
   
 *Conference / Training Updates*
 
