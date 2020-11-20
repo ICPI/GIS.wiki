@@ -1,3 +1,18 @@
+**November 20, 2020**
+
+*Admin*
+* New GIS Enthusiasts
+
+*Analytics & System Development*
+* Q4 Pano Integration Testing
+* Census Dashboard (ArcPortal challenges)
+
+*Spatial Data Management*
+* [ICPI SQUAD talk](https://pepfar.sharepoint.com/:f:/r/sites/ICPI/Products/Training%20and%20Webinars/2020/ICPI%20Inbrief_GIS_SQUAD_20201009?csf=1&web=1)
+* Uganda district update - https://github.com/ICPI/GIS/issues/49
+  
+*Conference / Training Updates*
+
 **October 23, 2020**
 
 *Admin*
