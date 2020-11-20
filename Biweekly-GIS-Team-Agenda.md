@@ -5,6 +5,7 @@
 
 *Analytics & System Development*
 * Q4 Pano Integration Testing
+* Lab Dossier map development
 * Census Dashboard (ArcPortal challenges)
 
 *Spatial Data Management*
