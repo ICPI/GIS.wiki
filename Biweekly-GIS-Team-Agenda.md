@@ -1,3 +1,14 @@
+**December 4, 2020**
+
+*Admin*
+* Geospatial Data Act Working Group (GDAWG) read out
+
+*Analytics & System Development*
+
+*Spatial Data Management*
+  
+*Conference / Training Updates*
+
 **November 20, 2020**
 
 *Admin*
