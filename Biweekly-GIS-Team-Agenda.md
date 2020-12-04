@@ -4,6 +4,7 @@
 * State's Geospatial Data Act Working Group (GDAWG) read out
 
 *Analytics & System Development*
+* FY21 Q1 Pano Requirements - Due Dec 4th
 
 *Spatial Data Management*
 * Ethiopia woreda update - https://github.com/ICPI/GIS/issues/109
