@@ -1,12 +1,13 @@
 **December 4, 2020**
 
 *Admin*
-* Geospatial Data Act Working Group (GDAWG) read out
+* State's Geospatial Data Act Working Group (GDAWG) read out
 
 *Analytics & System Development*
 
 *Spatial Data Management*
-  
+* Ethiopia woreda update - https://github.com/ICPI/GIS/issues/109
+
 *Conference / Training Updates*
 
 **November 20, 2020**
