@@ -1,3 +1,16 @@
+**January 29, 2021**
+
+*Admin*
+
+*Analytics & System Development*
+* Review of FY21 Q1 Panorama (screenshare)
+* Prospects for Spotlight maps
+
+*Spatial Data Management*
+* Côte d'Ivoire - https://github.com/ICPI/GIS/issues/121
+
+*Conference / Training Updates*
+
 **December 4, 2020**
 
 *Admin*
