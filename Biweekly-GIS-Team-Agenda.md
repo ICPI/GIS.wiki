@@ -1,7 +1,7 @@
 **January 29, 2021**
 
 *Admin*
-*Intrahealth presentation: https://github.com/ICPI/GIS/wiki/Biweekly-GIS-Team-Agenda
+*Intrahealth presentation: https://pepfar.sharepoint.com/:p:/r/sites/ICPI/Shared%20Documents/Clusters/DAQ/Geospatial%20Data/Resources/Intrahealth_Heard_2021.pptx?d=wd0662fdd5d0a4ccc8042a22ebc318dbf&csf=1&web=1&e=xP9iab
 
 *Analytics & System Development*
 * Review of FY21 Q1 Panorama (screenshare)
