@@ -6,10 +6,12 @@
 *Analytics & System Development*
 * FY21 Q1 Panorama
 * [GoFurther Partnership](https://www.state.gov/partnership-to-end-aids-and-cervical-cancer/) Fact Sheets: 10-map series
+* South Sudan HRH analysis?
 
 *Spatial Data Management*
 
 *Conference / Training Updates*
+* [New Online Course: Health Data Mapping Online Course | The DHS Program Blog](https://blog.dhsprogram.com/new-online-course-health-data-mapping-online-course/)
 
 **January 29, 2021**
 
