@@ -1,3 +1,15 @@
+**February 12, 2021**
+
+*Admin*
+* State's Geospatial Data Strategy 
+
+*Analytics & System Development*
+* FY21 Q1 Panorama
+
+*Spatial Data Management*
+
+*Conference / Training Updates*
+
 **January 29, 2021**
 
 *Admin*
