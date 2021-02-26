@@ -1,3 +1,16 @@
+**February 26, 2021**
+
+*Admin*
+* 
+
+*Analytics & System Development*
+* 
+
+*Spatial Data Management*
+
+*Conference / Training Updates*
+* 2/26, 8am - 4:15pm (PST): 2021 Virtual Los Angeles Geospatial Summit - https://spatial.usc.edu/los-angeles-geospatial-summit-events/2021-program-at-a-glance/
+
 **February 12, 2021**
 
 *Admin*
