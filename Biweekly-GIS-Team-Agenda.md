@@ -1,3 +1,15 @@
+**March 12, 2021**
+*Admin*
+* 
+
+*Analytics & System Development*
+* 
+
+*Spatial Data Management*
+
+*Conference / Training Updates*
+* COVID-19 TechXpo: https://www.astho.org/events/covid-19-techxpo/
+
 **February 26, 2021**
 
 *Admin*
