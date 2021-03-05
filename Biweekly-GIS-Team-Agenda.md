@@ -8,7 +8,8 @@
 *Spatial Data Management*
 
 *Conference / Training Updates*
-* COVID-19 TechXpo: https://www.astho.org/events/covid-19-techxpo/
+* March 31: COVID-19 TechXpo: https://www.astho.org/events/covid-19-techxpo/
+* April 6 - 8: Esri Developer Summit: https://www.esri.com/en-us/about/events/devsummit/overview
 
 **February 26, 2021**
 
