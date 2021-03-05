@@ -10,6 +10,7 @@
 
 *Conference / Training Updates*
 * March 31: COVID-19 TechXpo: https://www.astho.org/events/covid-19-techxpo/
+* April 5 - 11: National Public Health Week 2021: Building Bridges for Better Health: http://www.nphw.org/ 
 * April 6 - 8: Esri Developer Summit: https://www.esri.com/en-us/about/events/devsummit/overview
 
 **February 26, 2021**
