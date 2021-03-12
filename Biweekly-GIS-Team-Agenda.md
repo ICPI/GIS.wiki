@@ -5,6 +5,7 @@
 
 *Analytics & System Development*
 * HSS Labs Dossier & Treatment Dossier Maps
+* R script dev (Teddy)
 
 *Spatial Data Management*
 * Census collaboration
