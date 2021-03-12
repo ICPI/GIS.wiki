@@ -1,12 +1,14 @@
 **March 12, 2021**
 
 *Admin*
-* 
+
 
 *Analytics & System Development*
-* 
+* HSS Labs Dossier & Treatment Dossier Maps
 
 *Spatial Data Management*
+* Census collaboration
+* New Angola provinces
 
 *Conference / Training Updates*
 * March 31: COVID-19 TechXpo: https://www.astho.org/events/covid-19-techxpo/
