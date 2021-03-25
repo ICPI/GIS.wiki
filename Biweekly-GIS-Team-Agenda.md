@@ -1,3 +1,25 @@
+**March 26, 2021**
+
+*Admin*
+
+
+*Analytics & System Development*
+* HSS Labs Dossier & Treatment Dossier Maps
+
+*Spatial Data Management*
+* Census collaboration
+* New Angola provinces
+
+*Conference / Training Updates*
+* March 31: COVID-19 TechXpo: https://www.astho.org/events/covid-19-techxpo/
+* April 5 - 11: National Public Health Week 2021: Building Bridges for Better Health: http://www.nphw.org/ 
+* April 6 - 8: Esri Developer Summit: https://www.esri.com/en-us/about/events/devsummit/overview
+* April 7 - 11: American Association of Geographers Annual Meeting 2021: https://www2.aag.org/aagannualmeeting/
+* April 12 - 16: NVIDIA GTC 21 Conference: https://www.nvidia.com/en-us/gtc/
+* April 15 - 16: Radical Mapping: Making Meaning in Our Communities: https://www.laundromatproject.org/event/radical-mapping/
+* April 27 - 29: Global Digital Development Summit: https://www.gddsummit.org/
+
+
 **March 12, 2021**
 
 *Admin*
