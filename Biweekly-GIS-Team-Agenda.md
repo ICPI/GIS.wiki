@@ -2,13 +2,12 @@
 
 *Admin*
 
-
 *Analytics & System Development*
-* HSS Labs Dossier & Treatment Dossier Maps
+* HSS Labs Dossier & Treatment Dossier Map
 
 *Spatial Data Management*
-* Census collaboration
-* New Angola provinces
+* [2016_01_06_ICPI_DATIM GIS_OU Hierarchy Guide_COLOR](https://pepfar.sharepoint.com/:x:/r/sites/ICPI/Shared%20Documents/Clusters/DAQ/Geospatial%20Data/Projects/Spatial%20Data%20Management/2016_01_06_ICPI_DATIM%20GIS_OU%20Hierarchy%20Guide_COLOR.xlsx?d=wda965ae186ef4703922f503ccbf3dbff&csf=1&web=1&e=k7qCW4) 
+* New DATIM geometry import process
 
 *Conference / Training Updates*
 * March 31: COVID-19 TechXpo: https://www.astho.org/events/covid-19-techxpo/
@@ -18,7 +17,6 @@
 * April 12 - 16: NVIDIA GTC 21 Conference: https://www.nvidia.com/en-us/gtc/
 * April 15 - 16: Radical Mapping: Making Meaning in Our Communities: https://www.laundromatproject.org/event/radical-mapping/
 * April 27 - 29: Global Digital Development Summit: https://www.gddsummit.org/
-
 
 **March 12, 2021**
 
