@@ -1,3 +1,18 @@
+**April 9, 2021**
+
+*Admin*
+* COP Support
+
+*Analytics & System Development*
+
+*Spatial Data Management*
+
+*Conference / Training Updates*
+* April 12 - 16: NVIDIA GTC 21 Conference: https://www.nvidia.com/en-us/gtc/
+* April 15 - 16: Radical Mapping: Making Meaning in Our Communities: https://www.laundromatproject.org/event/radical-mapping/
+* April 27 - 29: Global Digital Development Summit: https://www.gddsummit.org/
+* June 7 - June 11: HELINA 2021 Conference: Pan-African health informatics conference 2021: https://kehia.org/events/helina-2021-call-for-papers/
+
 **March 26, 2021**
 
 *Admin*
