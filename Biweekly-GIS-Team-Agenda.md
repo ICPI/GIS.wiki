@@ -9,7 +9,12 @@
 *Spatial Data Management*
 
 *Conference / Training Updates*
+* April 27 - 29: American Climate Leadership Summit: https://web.cvent.com/event/ed5af75f-48ab-434f-8666-2d1854f7789c/summary
 * April 27 - 29: Global Digital Development Summit: https://www.gddsummit.org/
+* Apr 28 - 29: Esri Imagery and Remote Sensing Educators Summit: https://www.esri.com/en-us/about/events/remote-sensing-educators-summit/overview
+* May 13 - 14: International Conference on Medical Geography and Public Health
+* May 18 - 20: American Geographical Society - GeoConvergence Workshop: https://www.eventbrite.com/e/geoconvergence-workshop-tickets-145771196573
+* May 24 - 28: Data + AI Summit: https://databricks.com/dataaisummit/north-america-2021
 * June 7 - 11: HELINA 2021 Conference: Pan-African health informatics conference 2021: https://kehia.org/events/helina-2021-call-for-papers/
 * June 8 - 9: FedGeoDay Conference: https://www.eventbrite.com/e/fedgeoday-2021-tickets-151635689429
 
