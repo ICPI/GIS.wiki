@@ -1,3 +1,18 @@
+**April 23, 2021**
+
+*Admin*
+* Nate @ 25% PEPFAR
+* COP Support
+
+*Analytics & System Development*
+
+*Spatial Data Management*
+
+*Conference / Training Updates*
+* April 27 - 29: Global Digital Development Summit: https://www.gddsummit.org/
+* June 7 - 11: HELINA 2021 Conference: Pan-African health informatics conference 2021: https://kehia.org/events/helina-2021-call-for-papers/
+* June 8 - 9: FedGeoDay Conference: https://www.eventbrite.com/e/fedgeoday-2021-tickets-151635689429
+
 **April 9, 2021**
 
 *Admin*
