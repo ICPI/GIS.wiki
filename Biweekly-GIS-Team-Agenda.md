@@ -17,6 +17,7 @@
 * May 24 - 28: Data + AI Summit: https://databricks.com/dataaisummit/north-america-2021
 * June 7 - 11: HELINA 2021 Conference: Pan-African health informatics conference 2021: https://kehia.org/events/helina-2021-call-for-papers/
 * June 8 - 9: FedGeoDay Conference: https://www.eventbrite.com/e/fedgeoday-2021-tickets-151635689429
+* Sept 27 - Oct 2: Foss4G Buenos Aires 2021: https://2021.foss4g.org/
 
 **April 9, 2021**
 
