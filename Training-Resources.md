@@ -1,7 +1,7 @@
-### [ICPI PEPFAR Regional GIS Training](https://www.pepfar.net/OGAC-HQ/icpi/Shared%20Documents/Clusters/Geospatial%20Data/Archived%20Workstream%20Documents/Training/Regional%20GIS%20Training/Workbook/ICPI_%20PEPFAR%20GIS%20Training_ParticipantWorkbook.pdf)
+### [ICPI PEPFAR Regional GIS Training](https://pepfar.sharepoint.com/:b:/r/sites/ICPI/Shared%20Documents/Clusters/DAQ/Geospatial%20Data/Archived%20Workstream%20Documents/Training/Regional%20GIS%20Training/Workbook/ICPI_%20PEPFAR%20GIS%20Training_ParticipantWorkbook.pdf)
 _Training provided to PEPFAR stakeholders in Kigali, Rwanda from October 2016. This training was designed to provide the participants with knowledge and skills in the use of GIS software and geospatial data to better describe PEPFAR programmatic and research activities. Software requirements included: DATIM and QGIS. This document is available to USG only._
 
-### [Boundary Editing in QGIS](https://www.pepfar.net/sites/icpi/Shared%20Documents/Clusters/Geospatial%20Data/Projects/Spatial%20Data%20Management/Boundary%20Editing%20in%20QGIS_20181227_v1_1.pdf)
+### [Boundary Editing in QGIS](https://pepfar.sharepoint.com/:b:/r/sites/ICPI/Shared%20Documents/Clusters/DAQ/Geospatial%20Data/Projects/Spatial%20Data%20Management/Boundary%20Editing%20in%20QGIS_20181227_v1_1.pdf)
 _This guide was created in support of the President’s Emergency Plan for AIDS Relief (PEPFAR). It covers how to check topology & fix associated errors; how to align national borders of two different shapefiles; and how to edit subnational boundries to match a reference file such as OSM. This document is currently available to USG but may be shared more broadly upon request_.
 
 ### [DHS QGIS Training Workshop](https://s3.amazonaws.com/dhs-sites/SDR/resources/production/QGIS_Training_Workshop.zip)
