@@ -1,4 +1,4 @@
-### [PEPFAR Spatial Data Lifecycle, June 2020](https://www.pepfar.net/sites/icpi/Shared%20Documents/Clusters/Geospatial%20Data/Resources/PEPFAR%20Spatial%20Data%20Lifecycle_2020_Jun.pdf)
+### [PEPFAR Spatial Data Lifecycle, June 2020](https://pepfar.sharepoint.com/:b:/r/sites/ICPI/Shared%20Documents/Clusters/DAQ/Geospatial%20Data/Resources/PEPFAR%20Spatial%20Data%20Lifecycle_2020_Jun.pdf)
 
 _This document provides information on how PEPFAR data stewards create, receive, and manage spatial data. The document's primary objective is to define roles and responsibilities for the creation and management of spatial data in the program. It also does the following:_
 
@@ -9,8 +9,8 @@ _This document provides information on how PEPFAR data stewards create, receive,
 ### [PEPFAR-managed Boundary Files](http://www.arcgis.com/home/group.html?id=03fd0317a7b54d6b9a52139ab3b51702#overview)
 _Boundary files used within the PEPFAR program are maintained at HQ with support from the ICPI GIS team, and are what power the maps in both DATIM and Panorama. We work to match the boundary files to the hierarchies country teams enter into DATIM. The files are housed on ArcGIS Online (AGOL) in a group called PEFPAR_ALL. AGOL requires a username and password which is handled by each agency individually._
  
-* [CDC-PEPFAR AGOL Instruction & Orientation](https://www.pepfar.net/sites/icpi/Shared%20Documents/Clusters/Geospatial%20Data/Projects/Community%20of%20Pratice/Wiki/CDC-PEPFAR%20ArcGIS%20Online%20(AGOL)%20Instruction%20%20Orientation%20(2018Dec3).pptx) **_Updated Dec 2018_** - This slide deck guides CDC/PEPFAR personnel on the process to access ArcGIS Online & the PEPFAR spatial data repository
-* [USAID AGOL Instruction & Orientation](https://www.pepfar.net/sites/icpi/Shared%20Documents/Clusters/Geospatial%20Data/Projects/Community%20of%20Pratice/Wiki/04_USAID_AGOL_PEPFAR_ALL_20170324.pdf) - This document provides instructions on how to get an account, join the PEPFAR_ALL group, and access shapefiles.
+* [CDC-PEPFAR AGOL Instruction & Orientation](https://pepfar.sharepoint.com/:p:/r/sites/ICPI/Shared%20Documents/Clusters/DAQ/Geospatial%20Data/Projects/Community%20of%20Pratice/Wiki/CDC-PEPFAR%20ArcGIS%20Online%20(AGOL)%20Instruction%20%20Orientation%20(2018Dec3).pptx) **_Updated Dec 2018_** - This slide deck guides CDC/PEPFAR personnel on the process to access ArcGIS Online & the PEPFAR spatial data repository
+* [USAID AGOL Instruction & Orientation](https://pepfar.sharepoint.com/:b:/r/sites/ICPI/Shared%20Documents/Clusters/DAQ/Geospatial%20Data/Resources/PEPFAR%20Spatial%20Data%20Lifecycle_2020_Jun.pdf) - This document provides instructions on how to get an account, join the PEPFAR_ALL group, and access shapefiles.
 
 ### [Facility coordinates](https://datim.zendesk.com/hc/en-us/requests/new?ticket_form_id=54655)
 _Coordinates associated with PEPFAR-supported facilities are stored in DATIM, and are managed at the country level by DATIM site Administrators. USG DATIM users can submit a request for coordinates via a DATIM support ticket, or by contacting the HQ GIS Team._
