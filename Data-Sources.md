@@ -21,6 +21,3 @@ _GeoQuery provides access to integrated satellite, conflict, aid, economic, heal
 
 ### [GADM](http://gadm.org/)
 _GADM is database of Global Administrative Areas. They seek to provide boundary files for the administrative areas of all countries, at all levels of sub-division._
-
-### [IHME - Local Burden of Disease](http://www.healthdata.org/node/5967)
-_The Local Burden of Disease project at IHME aims to produce estimates of health outcomes and related measures that cover entire continents, but to do so at a granular, local resolution._
