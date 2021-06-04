@@ -1,3 +1,23 @@
+**June 4, 2021**
+
+*Admin*
+
+*Analytics & System Development*
+* Training materials
+
+*Spatial Data Management*
+
+*Conference / Training Updates*
+* June 6 - 9 FOSSGIS-Konferenz 2021: https://www.fossgis-konferenz.de/2021/
+* June 7 - 9 UCGIS Symposium 2021: Advancing GISScience-informed Policy Solutions: https://hopin.com/events/ucgis-symposium-2021
+* June 7 - 11: HELINA 2021 Conference: Pan-African health informatics conference 2021: https://kehia.org/events/helina-2021-call-for-papers/
+* June 8 - 9: FedGeoDay Conference: https://www.eventbrite.com/e/fedgeoday-2021-tickets-151635689429
+* June 21 - 22, Esri Education Summit: https://www.esri.com/en-us/about/events/education-summit/overview
+* June 21 - 24 GEO Virtual Symposium 2021: https://www.earthobservations.org/symposium2021.php
+* June 22 - 25 Cities' COVID Mitigation and Mapping (C2M2) Virtual Symposium: https://gis.harvard.edu/event/cities-covid-mitigation-and-mapping-c2m2-symposium
+* June 23 - 29 EO Dashboard Hackathon: https://www.eodashboardhackathon.org/
+* Sept 27 - Oct 2: Foss4G Buenos Aires 2021: https://2021.foss4g.org/
+
 **May 21, 2021**
 
 *Admin*
