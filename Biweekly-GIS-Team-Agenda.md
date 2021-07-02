@@ -1,3 +1,16 @@
+**July 2, 2021**
+
+*Admin*
+
+*Analytics & System Development*
+* Cervical cancer fact sheets
+
+*Spatial Data Management*
+* Common names DATIM Support article
+
+*Conference / Training Updates*
+* Sept 27 - Oct 2: Foss4G Buenos Aires 2021: https://2021.foss4g.org/
+
 **June 4, 2021**
 
 *Admin*
