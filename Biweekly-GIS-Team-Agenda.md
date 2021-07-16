@@ -1,3 +1,16 @@
+**July 16, 2021**
+
+*Analytics & System Development*
+* VMMC Panorama mapping
+* Cervical cancer fact sheets completed
+* PVA course submission
+
+*Spatial Data Management*
+* Common names DATIM Support article
+
+*Conference / Training Updates*
+* Sept 27 - Oct 2: Foss4G Buenos Aires 2021: https://2021.foss4g.org/
+
 **July 2, 2021**
 
 *Admin*
