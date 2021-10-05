@@ -3,7 +3,7 @@ _“This document presents specific examples of how GIS has served programs
 associated with key global health and development priorities. It is intended for program
 managers, technical specialists, and decision makers.”_
 
-### [Master facility list resource package: Guidance for countries wanting to strengthen their MFL](http://www.who.int/healthinfo/country_monitoring_evaluation/mfl/en/)
+### [Master facility list resource package: Guidance for countries wanting to strengthen their MFL](https://www.who.int/publications/i/item/9789241516495)
 _This package describes the elements needed to have a functional MFL, including a governance structure, a comprehensive and up-to-date facility list, and a software platform._
 
 ### [DHIS2 as a common geo-registry](https://healthgeolab.net/DOCUMENTS/Guidance_Common_Geo-registry_Ve1.pdf)
