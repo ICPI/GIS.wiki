@@ -6,6 +6,10 @@ _This document provides information on how PEPFAR data stewards create, receive,
 * _offers guidance on how spatial data collected through PEPFAR can strengthen the spatial data infrastructure of partner governments and;_
 * _promotes a stronger GIS community of practice in the program._
 
+### [Common Names for DATIM levels](https://datim.zendesk.com/hc/en-us/articles/4405100067988-Common-Names-for-DATIM-levels)
+
+_PEPFAR organizes data within a geographic hierarchy of regions, countries, provinces, and lower levels of administrative organization. In DATIM, these administrative levels are sometimes referred to by their level in the hierarchy (i.e. DATIM level 1-9). However, the common names for these "organization units", such as province or subcounty, do not exist in the system itself. This DATIM OU Hierarchy Common Names Guide provides a simple table that allows users to identify the common name for operating unit (OU) DATIM levels._
+
 ### [PEPFAR-managed Boundary Files](http://www.arcgis.com/home/group.html?id=03fd0317a7b54d6b9a52139ab3b51702#overview)
 _Boundary files used within the PEPFAR program are maintained at HQ with support from the ICPI GIS team, and are what power the maps in both DATIM and Panorama. We work to match the boundary files to the hierarchies country teams enter into DATIM. The files are housed on ArcGIS Online (AGOL) in a group called PEFPAR_ALL. AGOL requires a username and password which is handled by each agency individually._
  
