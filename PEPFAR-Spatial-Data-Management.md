@@ -1,4 +1,4 @@
-### [PEPFAR Spatial Data Lifecycle, June 2020](https://pepfar.sharepoint.com/:b:/r/sites/ICPI/Shared%20Documents/Clusters/DAQ/Geospatial%20Data/Resources/PEPFAR%20Spatial%20Data%20Lifecycle_2020_Jun.pdf)
+### [PEPFAR Spatial Data Lifecycle, June 2020](https://datim.zendesk.com/hc/en-us/articles/360049390651-PEPFAR-Spatial-Data-Life-Cycle)
 
 _This document provides information on how PEPFAR data stewards create, receive, and manage spatial data. The document's primary objective is to define roles and responsibilities for the creation and management of spatial data in the program. It also does the following:_
 
