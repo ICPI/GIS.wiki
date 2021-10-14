@@ -1,5 +1,8 @@
 **October 15, 2021**
 
+*Admin*
+* Cancelled biweekly PEPFAR GIS Training meeting for the time being
+
 *Analytics & System Development*
 * OVC Mapping for Pano Dossier Development
 
