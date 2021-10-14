@@ -1,7 +1,12 @@
 **October 15, 2021**
 *Analytics & System Development*
+* OVC Mapping for Pano Dossier Development
+
 *Spatial Data Management*
+
 *Conference / Training Updates*
+* Oct 19 - 20: Esri Imagery Summit: https://www.esri.com/en-us/about/events/imagery-summit/agenda/agenda
+* Oct 24 - 27: APHA Annual Meeting - https://apha.org/events-and-meetings/annual
 
 **July 30, 2021**
 
