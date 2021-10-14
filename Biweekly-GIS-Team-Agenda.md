@@ -1,3 +1,8 @@
+**October 15, 2021**
+*Analytics & System Development*
+*Spatial Data Management*
+*Conference / Training Updates*
+
 **July 30, 2021**
 
 *Analytics & System Development*
