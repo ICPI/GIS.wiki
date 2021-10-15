@@ -1,4 +1,4 @@
-**October 15, 2021**
+**October 22, 2021**
 
 *Admin*
 * Cancelled biweekly PEPFAR GIS Training meeting for the time being
@@ -12,6 +12,7 @@
 * Oct 19 - 20: Esri Imagery Summit: https://www.esri.com/en-us/about/events/imagery-summit/agenda/agenda
 * Oct 24 - 27: APHA Annual Meeting - https://apha.org/events-and-meetings/annual
 * Oct 25 - 28: Esri Infrastructure Management & GIS Conference: https://www.esri.com/en-us/about/events/imgis/overview
+* Nov 8 - 11: NVIDIA GTC Data Science Conference: https://www.nvidia.com/gtc/sessions/data-science
 
 * Follow up materials from UN World Data Forum (Oct 3 - 6): https://unstats.un.org/unsd/undataforum/
 
