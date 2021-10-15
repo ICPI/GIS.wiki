@@ -2,6 +2,7 @@
 
 *Admin*
 * Cancelled biweekly PEPFAR GIS Training meeting for the time being
+* Review of Keifer's outgoing projects
 
 *Analytics & System Development*
 * OVC Mapping for Pano Dossier Development
