@@ -15,7 +15,9 @@
 * Oct 19 - 20: Esri Imagery Summit: https://www.esri.com/en-us/about/events/imagery-summit/agenda/agenda
 * Oct 24 - 27: APHA Annual Meeting - https://apha.org/events-and-meetings/annual
 * Oct 25 - 28: Esri Infrastructure Management & GIS Conference: https://www.esri.com/en-us/about/events/imgis/overview
+* Nov 1 - 5: 2021 Indigenous Mapping Workshop: https://www.indigenousmaps.com/2021imw/
 * Nov 8 - 11: NVIDIA GTC Data Science Conference: https://www.nvidia.com/gtc/sessions/data-science
+* Nov 19 - 21: State of the Map Africa 2021: https://wiki.openstreetmap.org/wiki/State_of_the_Map_Africa_2021
 
 * Follow up materials from UN World Data Forum (Oct 3 - 6): https://unstats.un.org/unsd/undataforum/
 
