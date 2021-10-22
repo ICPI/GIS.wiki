@@ -15,6 +15,7 @@
 * Oct 19 - 20: Esri Imagery Summit: https://www.esri.com/en-us/about/events/imagery-summit/agenda/agenda
 * Oct 24 - 27: APHA Annual Meeting - https://apha.org/events-and-meetings/annual
 * Oct 25 - 28: Esri Infrastructure Management & GIS Conference: https://www.esri.com/en-us/about/events/imgis/overview
+* Oct 25 - 28: Spatial Data Science Conference: https://spatial-data-science-conference.com/2021/index.html
 * Nov 1 - 5: 2021 Indigenous Mapping Workshop: https://www.indigenousmaps.com/2021imw/
 * Nov 3 - 4: Esri Ocean, Weather, and Climate GIS Forum: https://www.esri.com/en-us/about/events/owc-forum/overview
 * Nov 8 - 11: NVIDIA GTC Data Science Conference: https://www.nvidia.com/gtc/sessions/data-science
