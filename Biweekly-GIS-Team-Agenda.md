@@ -1,3 +1,19 @@
+**November 5, 2021**
+
+*Admin*
+* Maddie Medina's last day!
+* PEPFAR/ICPI GIS Resource Page
+
+*Analytics & System Development*
+
+*Spatial Data Management*
+
+*Conference / Training Updates*
+* Nov 1 - 5: 2021 Indigenous Mapping Workshop: https://www.indigenousmaps.com/2021imw/
+* Nov 3 - 4: Esri Ocean, Weather, and Climate GIS Forum: https://www.esri.com/en-us/about/events/owc-forum/overview
+* Nov 8 - 11: NVIDIA GTC Data Science Conference: https://www.nvidia.com/gtc/sessions/data-science
+* Nov 19 - 21: State of the Map Africa 2021: https://wiki.openstreetmap.org/wiki/State_of_the_Map_Africa_2021
+
 **October 22, 2021**
 
 *Admin*
