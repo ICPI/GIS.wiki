@@ -5,8 +5,10 @@
 * PEPFAR/ICPI GIS Resource Page
 
 *Analytics & System Development*
+* OVC Mapping for Pano Dossier Development
 
 *Spatial Data Management*
+* DRC health zone update
 
 *Conference / Training Updates*
 * Nov 1 - 5: 2021 Indigenous Mapping Workshop: https://www.indigenousmaps.com/2021imw/
