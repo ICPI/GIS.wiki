@@ -3,6 +3,8 @@
 *Admin*
 * Maddie Medina's last day!
 * PEPFAR/ICPI GIS Resource Page
+* > [SharePoint Slide Deck](https://pepfar.sharepoint.com/:f:/r/sites/ICPI/Shared%20Documents/Clusters/DAQ/Geospatial%20Data/Working%20Folder/Geospatial%20Community%20of%20Practice/Menu%20of%20Ex%20%20%26%20Wiki%20Resources?csf=1&web=1&e=EdUisE)
+* > [GIS welcoming page](https://github.com/ICPI/GIS)
 
 *Analytics & System Development*
 * OVC Mapping for Pano Dossier Development
