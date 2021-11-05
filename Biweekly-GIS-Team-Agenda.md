@@ -12,6 +12,7 @@
 
 *Spatial Data Management*
 * DRC health zone update
+* PEPFAR site and facility counts
 
 *Conference / Training Updates*
 * Nov 1 - 5: 2021 Indigenous Mapping Workshop: https://www.indigenousmaps.com/2021imw/
