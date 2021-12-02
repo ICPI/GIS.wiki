@@ -5,6 +5,7 @@
 
 *Analytics & System Development*
 * PEPFAR-MoH DAA Country Briefs
+* ICPI/GIS GitHub splash page
 
 *Spatial Data Management*
 * VcPepfarPolygons: large update
