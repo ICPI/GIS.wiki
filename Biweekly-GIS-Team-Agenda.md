@@ -1,3 +1,19 @@
+**December 3, 2021**
+
+*Admin*
+* State Department Cartographer
+
+*Analytics & System Development*
+* PEPFAR-MoH DAA Country Briefs
+
+*Spatial Data Management*
+* VcPepfarPolygons: large update
+* Trinidad and Tobago
+* VcPepfarFacilities 
+
+*Conference / Training Updates*
+
+
 **November 5, 2021**
 
 *Admin*
