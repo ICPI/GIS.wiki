@@ -1,7 +1,7 @@
 **December 17, 2021**
 
 *Admin*
-*Casey Kalman introduction
+* Casey Kalman introduction
 
 *Analytics & System Development*
 
