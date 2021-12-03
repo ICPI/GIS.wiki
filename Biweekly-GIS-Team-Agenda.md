@@ -1,7 +1,8 @@
 **December 3, 2021**
 
 *Admin*
-*Introduce Casey Kalman to team
+*Casey Kalman introduction
+
 *Analytics & System Development*
 
 *Spatial Data Management*
