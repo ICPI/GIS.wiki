@@ -25,4 +25,4 @@ _Tool developed to identify potential data quality issues within point data sets
 ### [Guidance for Geospatial Data Quality Assurance](https://www.epa.gov/fedfac/guidance-geospatial-data-quality-assurance-project-plans)
 _This document describes the type of information that would be included in a QA Project Plan by anyone developing a geospatial project or using geospatial data_
 
-### [PEPFAR Reference Map, FY 2020](https://user-images.githubusercontent.com/13320367/104217885-f3673c00-5409-11eb-9819-aa3a51ee90d1.png)
+### [PEPFAR Reference Map, FY 2022](https://www.state.gov/wp-content/uploads/2021/12/Worldwide_PepfarPlansFY2021-Map.png)
