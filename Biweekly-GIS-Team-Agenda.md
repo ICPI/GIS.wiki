@@ -4,8 +4,12 @@
 * Casey Kalman introduction
 
 *Analytics & System Development*
+* PEPFAR World Map, 2022: https://www.state.gov/where-we-work-pepfar/
 
 *Spatial Data Management*
+* Trinidad and Tobago health facilities
+* Basemap for The Philippines
+* Revisions to Ethiopia woredas, zones, and regions
 
 *Conference / Training Updates*
 
