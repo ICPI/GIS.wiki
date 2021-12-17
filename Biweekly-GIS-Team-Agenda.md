@@ -14,6 +14,8 @@
 
 *Conference / Training Updates*
 * Dec 14 - 18: International Cartographic Conference - https://www.icc2021.net/
+* Dec 20 - 21: International Conference on Collaborative Mapping and GIS - https://waset.org/collaborative-mapping-and-gis-conference-in-december-2021-in-dubai
+* Esri: Python for Everyone course (free) - https://www.esri.com/training/catalog/57630436851d31e02a43f13c/python-for-everyone/
 
 
 **December 3, 2021**
