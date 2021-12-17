@@ -13,7 +13,7 @@
 * Revisions to Ethiopia woredas, zones, and regions
 
 *Conference / Training Updates*
-* Dec 14 - 18:International Cartographic Conference - https://www.icc2021.net/
+* Dec 14 - 18: International Cartographic Conference - https://www.icc2021.net/
 
 
 **December 3, 2021**
