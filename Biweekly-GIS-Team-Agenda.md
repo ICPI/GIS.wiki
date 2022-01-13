@@ -1,3 +1,18 @@
+**January 14, 2022**
+
+*Admin*
+
+*Analytics & System Development*
+* Cervical Cancer Fact Sheet Map Set
+* PEPFAR-MoH Data Alignment Map Set
+* Mapping OVC_HIVSTAT_POS, PMCTC_STATPOS, VLS for <15 year olds, and more
+
+*Spatial Data Management*
+* Repair to Botswana health zones
+* Basemap for The Philippines
+
+*Conference / Training Updates*
+
 **December 17, 2021**
 
 *Admin*
