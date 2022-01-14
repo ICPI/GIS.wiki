@@ -16,6 +16,7 @@
 * Basemap for The Philippines
 
 *Conference / Training Updates*
+* Esri FEDGIS **CANCELLED** 
 
 **December 17, 2021**
 
