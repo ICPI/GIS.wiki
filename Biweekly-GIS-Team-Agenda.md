@@ -1,7 +1,10 @@
 **January 14, 2022**
 
 *Admin*
-* [Future journal club topic?](https://www.weforum.org/agenda/2021/12/hiv-africa-healthcare-covid-pandemic/): These 6 maps reveal why distance is such a crucial factor in tackling HIV in Africa
+* Future journal club topic?
+> * https://www.weforum.org/agenda/2021/12/hiv-africa-healthcare-covid-pandemic/
+> * https://www.uc.edu/news/articles/2021/11/uc-maps-show-long-road-for-hiv-patients-in-africa.html
+> * https://journals.plos.org/globalpublichealth/article?id=10.1371/journal.pgph.0000013
 
 *Analytics & System Development*
 * Cervical Cancer Fact Sheet Map Set
