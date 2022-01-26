@@ -1,5 +1,5 @@
 **January 28, 2022**
-*Orientation to GIS Cluster, its role in PEPFAR, goals, activities, etc. to Casey Kalman. 
+*Orientation to GIS Cluster, its role in PEPFAR, goals, activities, etc. to Casey Kalman.*
 
 
 **January 14, 2022**
