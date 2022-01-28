@@ -3,6 +3,17 @@
 *Admin*
 * Orientation to GIS Cluster, its role in PEPFAR, goals, activities, etc. to Casey Kalman.
 
+*Analytics & System Development*
+* Botswana PHIA maps
+
+*Spatial Data Management*
+* VcPepfarPolygons
+* VcPepfarFacilities
+* [SharePoint link for shps](https://pepfar.sharepoint.com/:f:/r/sites/PRIMEInformationSystems/PanoramaEvolution/Panorama-PAW/Panorama%20-%20General/Visual%20Crossing%20Files?csf=1&web=1&e=al1FZz)
+* [Jira Ticket](https://jira.pepfar.net/browse/DMA-6141)
+
+*Paper Discussion*
+* [Kim et al. paper](https://journals.plos.org/globalpublichealth/article?id=10.1371/journal.pgph.0000013)
 
 **January 14, 2022**
 
