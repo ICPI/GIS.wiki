@@ -5,7 +5,7 @@
 *Analytics & System Development*
 
 *Spatial Data Management*
-* Standard workflow, persona data management, and methods documentation
+* Best Practices: Standard workflow, personal data management, and methods documentation
 
 *Conference / Training Updates*
 
