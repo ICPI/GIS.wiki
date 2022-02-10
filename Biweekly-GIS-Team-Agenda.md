@@ -1,3 +1,10 @@
+**February 11, 2022**
+*Admin*
+*Analytics & System Development*
+*Spatial Data Management*
+*Conference / Training Updates*
+
+
 **January 28, 2022**
 
 *Admin*
