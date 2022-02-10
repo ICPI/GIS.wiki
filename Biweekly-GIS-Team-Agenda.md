@@ -7,6 +7,8 @@
 *Spatial Data Management*
 * Best Practices: Standard workflow, personal data management, and methods documentation
 
+GIS COP22 Help Desk Support
+
 *Conference / Training Updates*
 
 
