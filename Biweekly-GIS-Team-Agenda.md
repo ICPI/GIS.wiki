@@ -3,13 +3,15 @@
 *Admin*
 
 *Analytics & System Development*
+* Botswana PHIA maps
+* Uganda PEPFAR-MoH Data Alignment Activity maps
+* OVC requirements updated in [ZenDesk ticket](https://datim.zendesk.com/agent/tickets/41886).
 
 *Spatial Data Management*
 * Best Practices: Standard workflow, personal data management, and methods documentation
+* GIS COP22 Help Desk Support
+* Question:  Does anyone know of a good example of MS Power BI - Population Pyramid ?
 
-GIS COP22 Help Desk Support
-
-Question:  Does anyone know of a good example of MS Power BI - Population Pyramid ?
 
 *Conference / Training Updates*
 
