@@ -9,6 +9,8 @@
 
 GIS COP22 Help Desk Support
 
+Question:  Does anyone know of a good example of MS Power BI - Population Pyramid ?
+
 *Conference / Training Updates*
 
 
