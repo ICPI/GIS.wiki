@@ -4,7 +4,7 @@ Access PEPFAR's official boundaries for operating units (OUs) at various enumera
 _Note: You will need to request access to the PEPFAR group before you will be able to view and download spatial files_
 
 ### PEPFAR Geospatial Data on SharePoint 
-https://pepfar.sharepoint.com/sites/ICPI/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FICPI%2FShared%20Documents%2FClusters%2FDAQ%2FSub%20Groups%20%28Denom%2C%20GIS%2C%20SIMS%2C%20Finan%29%2FGeospatial%20Data&viewid=b1c62c1e%2D281d%2D43d5%2D9132%2Dd22da169716b
+
 
 ## External Data Sources
 ### [Humanitarian Data Exchange (HDX)](https://data.humdata.org/)
