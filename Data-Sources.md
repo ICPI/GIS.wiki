@@ -1,7 +1,10 @@
-## Internal Data Sources
+## PEPFAR Internal Data Sources
 ### [PEPFAR ArcGIS Online (AGOL)](https://cdcarcgis.maps.arcgis.com/home/group.html?id=03fd0317a7b54d6b9a52139ab3b51702#overview)
 Access PEPFAR's official boundaries for operating units (OUs) at various enumeration levels. You can download shapefiles direction from AGOL for use in your preferred software. If using ArcGIS Pro, you'll be able to search for and add data to your project directly through the Add Data button. 
 _Note: You will need to request access to the PEPFAR group before you will be able to view and download spatial files_
+
+### [DATIM Map App](https://www.datim.org/dhis-web-maps/index.html)
+Here you can add various data layers to the map and then download the data to your computer. This is especially helpful for downloading facilities locations for a specific country or region. 
 
 ### PEPFAR Geospatial Data on SharePoint 
 
