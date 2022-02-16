@@ -1,8 +1,9 @@
 ## Internal Data Sources
 ### [PEPFAR ArcGIS Online (AGOL)](https://cdcarcgis.maps.arcgis.com/home/group.html?id=03fd0317a7b54d6b9a52139ab3b51702#overview)
 Access PEPFAR's official boundaries for operating units (OUs) at various enumeration levels. You can download shapefiles direction from AGOL for use in your preferred software. If using ArcGIS Pro, you'll be able to search for and add data to your project directly through the Add Data button. 
+_Note: You will need to request access to the PEPFAR group before you will be able to view and download spatial files_
 
-### PEPFAR SharePoint
+### [PEPFAR Geospatial Data on SharePoint] 9https://pepfar.sharepoint.com/sites/ICPI/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FICPI%2FShared%20Documents%2FClusters%2FDAQ%2FSub%20Groups%20%28Denom%2C%20GIS%2C%20SIMS%2C%20Finan%29%2FGeospatial%20Data&viewid=b1c62c1e%2D281d%2D43d5%2D9132%2Dd22da169716b)
 
 ## External Data Sources
 ### [Humanitarian Data Exchange (HDX)](https://data.humdata.org/)
