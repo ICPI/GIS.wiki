@@ -1,7 +1,7 @@
 ## Internal Data Sources
-###PEPFAR ArcGIS Online (AGOL)
+### PEPFAR ArcGIS Online (AGOL)
 
-###PEPFAR SharePoint
+### PEPFAR SharePoint
 
 ## External Data Sources
 ### [Humanitarian Data Exchange (HDX)](https://data.humdata.org/)
