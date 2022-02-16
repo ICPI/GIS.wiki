@@ -1,5 +1,6 @@
 ## Internal Data Sources
-### PEPFAR ArcGIS Online (AGOL)
+### [PEPFAR ArcGIS Online (AGOL)](https://cdcarcgis.maps.arcgis.com/home/group.html?id=03fd0317a7b54d6b9a52139ab3b51702#overview)
+Access PEPFAR's official boundaries for operating units (OUs) at various enumeration levels. You can download shapefiles direction from AGOL for use in your preferred software. If using ArcGIS Pro, you'll be able to search for and add data to your project directly through the Add Data button. 
 
 ### PEPFAR SharePoint
 
