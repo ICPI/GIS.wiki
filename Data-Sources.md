@@ -5,6 +5,7 @@ _Note: You will need to request access to the PEPFAR group before you will be ab
 
 ### [DATIM Map App](https://www.datim.org/dhis-web-maps/index.html)
 Here you can add various data layers to the map and then download the data to your computer. This is especially helpful for downloading facilities locations for a specific country or region. Data will download in geojson format. This can be converted using your preferred GIS software or online tools such as [MyGeoData Converter](https://mygeodata.cloud/converter/).
+_R Code for Pulling Data from DATIM can be found in the [Denominators Repository](https://github.com/ICPI/Denominators/blob/master/YODA/R/datim_geo.R)_
 
 ### PEPFAR Geospatial Data on SharePoint 
 
