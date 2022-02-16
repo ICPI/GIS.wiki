@@ -4,7 +4,7 @@ Access PEPFAR's official boundaries for operating units (OUs) at various enumera
 _Note: You will need to request access to the PEPFAR group before you will be able to view and download spatial files_
 
 ### [DATIM Map App](https://www.datim.org/dhis-web-maps/index.html)
-Here you can add various data layers to the map and then download the data to your computer. This is especially helpful for downloading facilities locations for a specific country or region. 
+Here you can add various data layers to the map and then download the data to your computer. This is especially helpful for downloading facilities locations for a specific country or region. Data will download in geojson format. This can be converted using your preferred GIS software or online tools such as [MyGeoData Converter](https://mygeodata.cloud/converter/).
 
 ### PEPFAR Geospatial Data on SharePoint 
 
