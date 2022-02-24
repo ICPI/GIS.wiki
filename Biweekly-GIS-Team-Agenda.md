@@ -1,3 +1,17 @@
+**February 25, 2022**
+
+*Admin*
+* PEPFAR GIS Community of Practice - what is it, what activities support it, how can we strengthen it?
+
+*Analytics & System Development*
+
+*Spatial Data Management*
+* Missing Geometry Query
+* - A new SQL View: https://www.datim.org/api/29/sqlViews/cFyY0U2QxPI/data.csv 
+* - Downstream ticket coordination: https://github.com/ICPI/GIS/issues
+
+*Conference / Training Updates*
+
 **February 11, 2022**
 
 *Admin*
