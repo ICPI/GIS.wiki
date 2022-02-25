@@ -1,18 +1,18 @@
 **February 25, 2022**
 
 *Admin*
-* PEPFAR GIS Community of Practice - what is it, what activities support it, how can we strengthen it?
+* PEPFAR GIS Community of Practice - what is it, what activities support it, how can we strengthen it? - Casey
 
 *Analytics & System Development*
 
 *Spatial Data Management*
-* Missing Geometry Query
+* Missing Geometry Query - Casey
 * - A new SQL View: https://www.datim.org/api/29/sqlViews/cFyY0U2QxPI/data.csv 
 * - Downstream ticket coordination: https://github.com/ICPI/GIS/issues
 
-*COP22 HelpDesk support starts Monday Feb 28, 2022 - Jim
+* COP22 HelpDesk support starts Monday Feb 28, 2022 - Jim
 
-*Question about Ukraine, and potentially Poland - Jim
+* Question about Ukraine, and potentially Poland - Jim
 
 *Conference / Training Updates*
 
