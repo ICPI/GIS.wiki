@@ -16,6 +16,8 @@
 
 *Conference / Training Updates*
 * American Association of Geographers 2022 Annual Meeting (Feb 25 - Mar 1): https://www.aag.org/events/2022-aag-annual-meeting/
+
+
 **February 11, 2022**
 
 *Admin*
