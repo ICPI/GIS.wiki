@@ -10,6 +10,10 @@
 * - A new SQL View: https://www.datim.org/api/29/sqlViews/cFyY0U2QxPI/data.csv 
 * - Downstream ticket coordination: https://github.com/ICPI/GIS/issues
 
+*COP22 HelpDesk support starts Monday Feb 28, 2022 - Jim
+
+*Question about Ukraine, and potentially Poland - Jim
+
 *Conference / Training Updates*
 
 **February 11, 2022**
