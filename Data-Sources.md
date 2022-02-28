@@ -7,7 +7,8 @@ _Note: You will need to request access to the PEPFAR group before you will be ab
 Here you can add various data layers to the map and then download the data to your computer. This is especially helpful for downloading facilities locations for a specific country or region. Data will download in geojson format. This can be converted using your preferred GIS software or online tools such as [MyGeoData Converter](https://mygeodata.cloud/converter/).
 _R Code for Pulling Data from DATIM can be found in the [Denominators Repository](https://github.com/ICPI/Denominators/blob/master/YODA/R/datim_geo.R)_ 
 
-### [PEPFAR Geospatial files on SharePoint](https://pepfar.sharepoint.com/sites/PRIMEInformationSystems/PanoramaEvolution/Forms/AllItems.aspx?FolderCTID=0x0120004A2AE95788B9844BA240B4B2AA73C6D2&id=%2Fsites%2FPRIMEInformationSystems%2FPanoramaEvolution%2FPanorama%2DPAW%2FPanorama%20%2D%20General%2FVisual%20Crossing%20Files&viewid=abb85da4%2D7bdf%2D4478%2Db9f5%2D5e890c6ea693)
+### [Panorama Geospatial files on SharePoint](https://pepfar.sharepoint.com/sites/PRIMEInformationSystems/PanoramaEvolution/Forms/AllItems.aspx?FolderCTID=0x0120004A2AE95788B9844BA240B4B2AA73C6D2&id=%2Fsites%2FPRIMEInformationSystems%2FPanoramaEvolution%2FPanorama%2DPAW%2FPanorama%20%2D%20General%2FVisual%20Crossing%20Files&viewid=abb85da4%2D7bdf%2D4478%2Db9f5%2D5e890c6ea693)
+These geospatial files form the basis for PEPFAR Panorama maps
 
 ## External Data Sources
 ### [Humanitarian Data Exchange (HDX)](https://data.humdata.org/)
