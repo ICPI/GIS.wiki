@@ -6,9 +6,10 @@
 *Analytics & System Development*
 
 *Spatial Data Management*
+* Missing Geometry Query update- Nate
 
 *Conference / Training Updates*
-
+* Webinar on Advanced Population Mapping in DHIS2 - 23 March, 14:00 Oslo time (GMT+1): [Register here](https://docs.google.com/forms/d/e/1FAIpQLSfsuzLY2ljem3DU3TenOLJhweJgF0dZCGAOTZO5xP0go84uHg/viewform) - Nate
 
 **February 25, 2022**
 
