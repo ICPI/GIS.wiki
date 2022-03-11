@@ -8,6 +8,7 @@
 
 *Analytics & System Development*
 * Does anyone have experience with Google Earth Engine? - Casey
+* Pano Enhancements: OVC and Space-Time Cubes - Nate/Ed
 
 *Spatial Data Management*
 * Missing Geometry Query update (Brazil, Burkina Faso, Ukraine) - Nate
