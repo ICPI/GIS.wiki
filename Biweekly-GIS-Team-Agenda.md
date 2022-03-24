@@ -1,10 +1,20 @@
+**March 25, 2022**
+
+*Admin*
+
+*Analytics & System Development*
+
+*Spatial Data Management*
+* Missing Geometry Query update (Mali, Senegal, Sierra Leone, Tanzania, Togo, Uganda) - Nate
+
+*Conference / Training Updates*
+
 **March 11, 2022**
 
 *Admin*
 * PEPFAR GIS Community of Practice - Engagement Follow up - Casey
   - Draft goals can be found on [sharepoint](https://pepfar.sharepoint.com/:w:/r/sites/ICPI/Shared%20Documents/Clusters/DAQ/Sub%20Groups%20(Denom,%20GIS,%20SIMS,%20Finan)/Geospatial%20Data/Projects/Community%20of%20Pratice/COoP%20Purpose%20and%20Goals%202022.docx?d=wf6924b04febc4de5bb65a36c27db11d8&csf=1&web=1&e=gycvyI) 
   - Thoughts about trying to increase engagement via Slack? other platforms?
-
 
 *Analytics & System Development*
 * Does anyone have experience with Google Earth Engine? - Casey
