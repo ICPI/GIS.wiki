@@ -3,7 +3,7 @@
 *Admin*
 
 *Analytics & System Development*
-DHIS2 Advanced Population Mapping - Crosscut.io   Catchment Areas  Building Footprints  also OSMnx examples / ideas - Jim
+* DHIS2 Advanced Population Mapping - Crosscut.io   Catchment Areas  Building Footprints  also OSMnx examples / ideas - Jim
 
 *Spatial Data Management*
 * Missing Geometry Query update (Mali, Senegal, Sierra Leone, Tanzania, Togo, Uganda) - Nate
