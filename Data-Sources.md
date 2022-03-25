@@ -34,3 +34,5 @@ _GeoQuery provides access to integrated satellite, conflict, aid, economic, heal
 
 ### [GADM](http://gadm.org/)
 _GADM is database of Global Administrative Areas. They seek to provide boundary files for the administrative areas of all countries, at all levels of sub-division._
+
+### [IHME HIV Prevalence Raster] (https://ghdx.healthdata.org/record/ihme-data/africa-hiv-prevalence-geospatial-estimates-2000-2017)
