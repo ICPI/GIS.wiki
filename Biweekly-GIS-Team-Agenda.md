@@ -9,6 +9,11 @@
 * Missing Geometry Query update (Mali, Senegal, Sierra Leone, Tanzania, Togo, Uganda) - Nate
 
 *Conference / Training Updates*
+* Open Source 101 (March 29): https://opensource101.com/
+* Esri Imagery and Remote Sensing Educators Summit (March 31): https://www.esri.com/en-us/about/events/remote-sensing-educators-summit/overview
+* Esri Southeast User Conference (March 31 - April 1): https://www.esri.com/en-us/about/events/esri-southeast-uc/overview
+* State of the Map US (April 1 - 3): https://2022.stateofthemap.us/ 
+* Esri Geodesign Summit (April 11 - 13): https://www.esri.com/en-us/about/events/geodesign-summit/overview
 
 **March 11, 2022**
 
