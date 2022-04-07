@@ -1,3 +1,14 @@
+**April 8, 2022**
+
+*Admin*
+
+*Analytics & System Development*
+
+*Spatial Data Management*
+* Draft polygon update process document
+
+*Conference / Training Updates*
+
 **March 25, 2022**
 
 *Admin*
