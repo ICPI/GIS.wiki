@@ -8,6 +8,7 @@
 * Draft polygon update process document
 
 *Conference / Training Updates*
+* [MapGive & MapUganda Mapathon](https://www.eventbrite.com/e/mapgive-mapuganda-mapathon-registration-315750597537), April 13
 
 **March 25, 2022**
 
