@@ -6,6 +6,7 @@
 
 *Spatial Data Management*
 * Draft polygon update process document - Nate
+* File sharing with country teams - Casey
 
 *Conference / Training Updates*
 * [MapGive & MapUganda Mapathon](https://www.eventbrite.com/e/mapgive-mapuganda-mapathon-registration-315750597537), April 13
