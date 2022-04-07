@@ -3,6 +3,7 @@
 *Admin*
 
 *Analytics & System Development*
+* [Tuberculosis attributed to transmission within healthcare facilities, Botswana-The Kopanyo Study. 2022](https://pubmed.ncbi.nlm.nih.gov/35382909/) - Jim
 
 *Spatial Data Management*
 * Draft polygon update process document - Nate
