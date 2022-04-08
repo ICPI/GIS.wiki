@@ -11,6 +11,7 @@
 
 *Conference / Training Updates*
 * [MapGive & MapUganda Mapathon](https://www.eventbrite.com/e/mapgive-mapuganda-mapathon-registration-315750597537), April 13
+* Esri Geodesign Summit (April 11 - 13): https://www.esri.com/en-us/about/events/geodesign-summit/overview
 
 **March 25, 2022**
 
