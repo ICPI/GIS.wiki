@@ -1,3 +1,14 @@
+**April 22, 2022**
+
+*Admin*
+
+*Analytics & System Development*
+
+*Spatial Data Management*
+* [PepfarPolygonMaintenance_DRAFT_2022_Apr](https://pepfar.sharepoint.com/:w:/r/sites/ICPI/Shared%20Documents/Clusters/DAQ/Sub%20Groups%20(Denom,%20GIS,%20SIMS,%20Finan)/Geospatial%20Data/Resources/PepfarPolygonMaintenance_DRAFT_2022_Apr.docx?d=we6e8533acbfc458db30fd5d4a3428ea8&csf=1&web=1&e=qdhXLz) - Nate
+
+*Conference / Training Updates*
+
 **April 8, 2022**
 
 *Admin*
