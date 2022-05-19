@@ -1,15 +1,13 @@
-**May 6, 2022**
+**May 20, 2022**
 
 *Admin*
 
 *Analytics & System Development*
-* Panorama Map Building
 
 *Spatial Data Management*
-* Missing Geometry Query update (Thailand) - Nate
+* Missing Geometry Query update (Ghana & Thailand) - Nate
 
 *Conference / Training Updates*
-* Open Source Geospatial Data in Environmental Management (May 6 - French, May 13 - English): https://www.eventbrite.com/e/open-source-geospatial-data-in-environmental-management-tickets-323853443367?aff=ebdssbdestsearch
 
 **April 22, 2022**
 
