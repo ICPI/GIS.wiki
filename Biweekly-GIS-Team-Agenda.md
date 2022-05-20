@@ -6,6 +6,7 @@
 
 *Spatial Data Management*
 * Missing Geometry Query update (Ghana & Thailand) - Nate
+* WHO Global Health Facilities Database - Nate
 
 *Conference / Training Updates*
 
