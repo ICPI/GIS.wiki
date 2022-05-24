@@ -1,6 +1,7 @@
 **May 20, 2022**
 
 *Admin*
+*Review and update [GIS sub-cluster workplan](https://pepfar.sharepoint.com/:x:/r/sites/ICPI/Shared%20Documents/Clusters/DAQ/Sub%20Groups%20(Denom,%20GIS,%20SIMS,%20Finan)/Geospatial%20Data/Copy%20of%202021%20Geospatial%20Data%20Cluster%20Workplan.xlsx?d=w42f7cee693324207ac594fd10d2fc866&csf=1&web=1&e=uaCFdj)- Casey 
 
 *Analytics & System Development*
 
