@@ -5,7 +5,7 @@
 *Analytics & System Development*
 * World Cartogram update with 2020 data - Nate
 * IAS Graphics - Nate
-* OVC/PMTCT AWS check in
+* OVC/PMTCT PAWS check in
 
 *Spatial Data Management*
 * Missing Geometry Query update (Nepal) - Nate
