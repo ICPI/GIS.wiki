@@ -1,3 +1,17 @@
+**June 17, 2022**
+
+*Admin*
+
+*Analytics & System Development*
+* World Cartogram update with 2020 data - Nate
+* IAS Graphics - Nate
+* OVC/PMTCT AWS check in
+
+*Spatial Data Management*
+* Missing Geometry Query update (Nepal) - Nate
+
+*Conference / Training Updates*
+
 **May 20, 2022**
 
 *Admin*
