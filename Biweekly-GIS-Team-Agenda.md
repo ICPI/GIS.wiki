@@ -1,3 +1,13 @@
+**July 1, 2022**
+
+*Admin*
+
+*Analytics & System Development*
+* New World HIV Cartogram - Nate
+* Update to Panorama and Spotlight base map - Nate 
+* Update to cervical cancer fact sheets - Nate 
+* Map series for IAS PEPFAR booth (VLS series; PEPFAR-supported sites, HRH, and labs - African continent) - Nate
+
 **June 17, 2022**
 
 *Admin*
