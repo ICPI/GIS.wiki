@@ -7,6 +7,7 @@
 * Update to Panorama and Spotlight base map - Nate 
 * Update to cervical cancer fact sheets - Nate 
 * Map series for IAS PEPFAR booth (VLS series; PEPFAR-supported sites, HRH, and labs - African continent) - Nate
+* Python script tool for batch reprojecting - Zhanar
 
 **June 17, 2022**
 
