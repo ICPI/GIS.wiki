@@ -8,6 +8,7 @@
 * Update to cervical cancer fact sheets - Nate 
 * Map series for IAS PEPFAR booth (VLS series; PEPFAR-supported sites, HRH, and labs - African continent) - Nate
 * Python script tool for batch reprojecting - Zhanar
+* Update on mapping countries in Excel - Zhanar
 
 **June 17, 2022**
 
