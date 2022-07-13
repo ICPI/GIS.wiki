@@ -14,7 +14,7 @@
 * Lesotho missing geometry and use of DATIM Maps App - Casey
 
 *Conference / Training Updates*
-* URISA GIS Pro Meeting (October) - [More info](https://www.urisa.org/gis-pro) Casey 
+* URISA GIS Pro Meeting (October) - [More info](https://www.urisa.org/gis-pro) - Casey 
 * NACIS Annual Meeting (October) - [More info](https://nacis.org/) - Casey
 
 **July 1, 2022**
