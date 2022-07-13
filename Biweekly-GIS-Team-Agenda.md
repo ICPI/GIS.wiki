@@ -2,6 +2,10 @@
 **July 15, 2022**
 
 *Admin*
+* GIS Sub-Cluster [Doodle Poll](https://doodle.com/meeting/participate/id/epgDZ86d)
+* Round Robin
+  - What are you working on? 
+  - What are some GIS/mapping needs that you've been hearing about from country teams? 
 
 *Analytics & System Development*
 * OVC/PMTCT PAWS check in
