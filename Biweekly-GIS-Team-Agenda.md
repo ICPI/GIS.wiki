@@ -7,6 +7,7 @@
   - What are some GIS/mapping needs that you've been hearing about from country teams? 
 
 *Analytics & System Development*
+* Urban and rural classification in support of VMMC analysis - Jim/Zhanar
 
 *Spatial Data Management*
 
