@@ -1,3 +1,18 @@
+**July 29, 2022**
+
+*Admin*
+* GIS Sub-Cluster [Doodle Poll](https://doodle.com/meeting/participate/id/epgDZ86d) - Casey
+* Round Robin - Casey
+  - What are you working on? 
+  - What are some GIS/mapping needs that you've been hearing about from country teams? 
+
+*Analytics & System Development*
+
+*Spatial Data Management*
+
+*Conference / Training Updates*
+* URISA GIS Pro Meeting (October) - [More info](https://www.urisa.org/gis-pro)
+* NACIS Annual Meeting (October) - [More info](https://nacis.org/)
 
 **July 15, 2022**
 
