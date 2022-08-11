@@ -1,3 +1,17 @@
+**August 12, 2022**
+
+*Admin*
+
+*Analytics & System Development*
+* Urban and rural classification - debrief of STARC Code discussion - All
+
+*Spatial Data Management*
+* [Common Names for DATIM Levels](https://datim.zendesk.com/hc/en-us/articles/4405100067988-Common-Names-for-DATIM-Levels) - Nate
+
+*Conference / Training Updates*
+* URISA GIS Pro Meeting (October) - [More info](https://www.urisa.org/gis-pro)
+* NACIS Annual Meeting (October) - [More info](https://nacis.org/)
+
 **July 29, 2022**
 
 *Admin*
