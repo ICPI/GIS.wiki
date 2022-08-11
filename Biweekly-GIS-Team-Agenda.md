@@ -1,6 +1,9 @@
 **August 12, 2022**
 
 *Admin*
+* Round Robin
+  - What are you working on?
+  - What are some GIS/mapping needs that you've been hearing about from country teams?
 
 *Analytics & System Development*
 * Urban and rural classification - debrief of STARC Code discussion - All
