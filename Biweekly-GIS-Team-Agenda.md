@@ -6,6 +6,7 @@
   - What are some GIS/mapping needs that you've been hearing about from country teams?
 
 *Analytics & System Development*
+* Panorama deadline
 * Urban and rural classification - debrief of STARC Code discussion - All
 
 *Spatial Data Management*
