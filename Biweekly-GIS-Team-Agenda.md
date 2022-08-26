@@ -9,6 +9,7 @@
 * Urban and rural classification - debrief of STARC Code discussion - All
 
 *Spatial Data Management*
+* [geoBoundaries](https://www.geoboundaries.org/)
 
 *Conference / Training Updates*
 * URISA GIS Pro Meeting (October) - [More info](https://www.urisa.org/gis-pro)
