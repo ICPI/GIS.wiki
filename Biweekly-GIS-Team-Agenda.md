@@ -1,3 +1,19 @@
+**September 9, 2022**
+
+*Admin*
+* Round Robin
+  - What are you working on?
+  - What are some GIS/mapping needs that you've been hearing about from country teams?
+
+*Analytics & System Development*
+* Mapping community-based activities - Nate
+
+*Spatial Data Management*
+
+*Conference / Training Updates*
+* URISA GIS Pro Meeting (October) - [More info](https://www.urisa.org/gis-pro)
+* NACIS Annual Meeting (October) - [More info](https://nacis.org/)
+
 **August 26, 2022**
 
 *Admin*
