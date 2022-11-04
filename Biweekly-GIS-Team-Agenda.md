@@ -1,3 +1,11 @@
+**November 4, 2022**
+
+*Analytics & System Development*
+* ["Differences between gridded population data impact measures of geographic access to healthcare in sub-Saharan Africa." Nature, Communications Medicine volume 2, Article number: 117.](https://www.nature.com/articles/s43856-022-00179-4) - Nate
+
+*Spatial Data Management*
+* AGOL public polygons - Nate
+
 **September 9, 2022**
 
 *Admin*
