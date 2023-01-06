@@ -1,3 +1,17 @@
+**January 6, 2022**
+
+*Analytics & System Development*
+* [Geography in the FY24 Technical Considerations](https://www.state.gov/public-comment-pepfar-cop-rop-2023-guidance-and-fy24-technical-considerations/) - Nate
+
+*Spatial Data Management*
+* WHO GIS Centre, Ravi Shankar, call debriefing - Nate
+* Spatial Data Lifecycle revisions - All
+* Facility coordinate upgrade - Nate and Casey
+
+*Other*
+* [Mapping age- and sex-specific HIV prevalence in adults in sub-Saharan Africa, 2000–2018 - BMC Medicine](https://bmcmedicine.biomedcentral.com/articles/10.1186/s12916-022-02639-z)
+* [Open Mapping towards Sustainable Development Goals - Voices of YouthMappers on Community Engaged Scholarship](https://link.springer.com/book/10.1007/978-3-031-05182-1)
+
 **November 4, 2022**
 
 *Analytics & System Development*
