@@ -1,10 +1,10 @@
-**February 3, 2022**
+**February 3, 2023**
 
 *Spatial Data Management*
 * Spatial Data Lifecycle revisions - All
 * Facility coordinate upgrade, next steps - All
 
-**January 6, 2022**
+**January 6, 2023**
 
 *Analytics & System Development*
 * [Geography in the FY24 Technical Considerations](https://www.state.gov/public-comment-pepfar-cop-rop-2023-guidance-and-fy24-technical-considerations/) - Nate
