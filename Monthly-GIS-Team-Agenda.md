@@ -1,3 +1,9 @@
+**February 3, 2022**
+
+*Spatial Data Management*
+* Spatial Data Lifecycle revisions - All
+* Facility coordinate upgrade, next steps - All
+
 **January 6, 2022**
 
 *Analytics & System Development*
