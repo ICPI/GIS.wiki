@@ -3,7 +3,7 @@
 *Spatial Data Management*
 * Spatial Data Lifecycle revisions - All
 * Facility coordinate upgrade, next steps - All
-* Geo-enabled Microplanning Handbook, [COVAX GIS WG Site](covid19giswg.net) - Nate
+* Geo-enabled Microplanning Handbook, [COVAX GIS WG Site](https://www.covid19giswg.net/resources) - Nate
 
 *Conference / Training Updates*
 * FedGIS
