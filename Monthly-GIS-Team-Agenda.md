@@ -4,6 +4,9 @@
 * Spatial Data Lifecycle revisions - All
 * Facility coordinate upgrade, next steps - All
 
+*Conference / Training Updates*
+* FedGIS
+
 **January 6, 2023**
 
 *Analytics & System Development*
