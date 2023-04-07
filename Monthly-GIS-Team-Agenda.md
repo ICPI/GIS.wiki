@@ -1,3 +1,14 @@
+**April 7, 2023**
+
+*Spatial Data Management*
+
+* Facility coordinate upgrade update
+* Spatial Data Lifecycle is live
+* AGOL opening and priorities
+
+*Analytics & System Development*
+* Panorama tools
+
 **February 3, 2023**
 
 *Spatial Data Management*
