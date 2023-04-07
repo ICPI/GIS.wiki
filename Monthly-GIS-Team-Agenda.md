@@ -8,7 +8,7 @@
 
 *Analytics & System Development*
 * Panorama tools
-* Style guide
+* Pano style guide
 
 **February 3, 2023**
 
