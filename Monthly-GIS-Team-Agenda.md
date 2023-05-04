@@ -1,7 +1,7 @@
 **May 5, 2023**
 *Spatial Data Management*
 * Facility coordinate upgrade update 
-* I received a suggestion that we create a resource that would allow folks to understand the completeness and potential data issues for different OUs (Casey)
+* I received a suggestion that we create a resource that would allow folks to understand the completeness and potential data issues for different OUs facility coordinates (Casey)
 
 **April 7, 2023**
 
