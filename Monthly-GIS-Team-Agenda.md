@@ -1,7 +1,14 @@
 **May 5, 2023**
+
 *Spatial Data Management*
-* Facility coordinate upgrade update 
+* Polygon updates (Nate)
+* * Indonesia
+* * West Africa: Benin, Burkina Faso, Liberia, Sierra Leone
 * I received a suggestion that we create a resource that would allow folks to understand the completeness and potential data issues for different OUs facility coordinates (Casey)
+* BASE (Nate)
+
+*Other*
+* [Spatio-temporal estimates of HIV risk group proportions for adolescent girls and young women across 13 priority countries in sub-Saharan Africa - PLOS Global Public Health](https://journals.plos.org/globalpublichealth/article?id=10.1371/journal.pgph.0001731)
 
 **April 7, 2023**
 
