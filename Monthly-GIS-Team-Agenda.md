@@ -1,3 +1,13 @@
+**June 2, 2023**
+
+*Spatial Data Management*
+* Point updates (Nate)
+* * Indonesia, Malawi, Jamaica, Senegal, Togo, Trinidad and Tobago
+* CoordinateCompletionSummary_2023_May
+* VcPepfarPolygons and VcPepfarFacilities
+
+*Other*
+
 **May 5, 2023**
 
 *Spatial Data Management*
