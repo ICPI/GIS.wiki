@@ -2,10 +2,10 @@
 
 *Spatial Data Management*
 * Esri credit summary
-* Point updates (Nate)
-* * Indonesia, Malawi, Jamaica, Senegal, Togo, Trinidad and Tobago
 * Polygon updates (Nate)
 * * Burma, Cameroon, Dominican Republic, WesternHemisphere_5_Subnational
+* Point updates (Nate)
+* * Indonesia, Malawi, Jamaica, Senegal, Togo, Trinidad and Tobago
 * CoordinateCompletionSummary_2023_May
 * VcPepfarPolygons and VcPepfarFacilities
 
