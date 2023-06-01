@@ -1,6 +1,7 @@
 **June 2, 2023**
 
 *Spatial Data Management*
+* Esri credit summary
 * Point updates (Nate)
 * * Indonesia, Malawi, Jamaica, Senegal, Togo, Trinidad and Tobago
 * CoordinateCompletionSummary_2023_May
