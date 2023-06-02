@@ -1,9 +1,9 @@
 **June 2, 2023**
 
 *Spatial Data Management*
-* Esri credit summary
 * Polygon updates (Nate)
 * * Burma, Cameroon, Dominican Republic, WesternHemisphere_5_Subnational
+* Esri credit summary
 * Point updates (Nate)
 * * Indonesia, Malawi, Jamaica, Senegal, Togo, Trinidad and Tobago
 * CoordinateCompletionSummary_2023_May
