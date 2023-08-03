@@ -1,3 +1,15 @@
+**August 4, 2023**
+
+*Analytics & System Development*
+* Developing a pre and post test for our GIS course (Ed)
+
+*Spatial Data Management*
+* VcPepfarPolygons for the Q3-Initial release (Nate)
+
+*Other*
+* CDC abstracts for several upcoming conferences (Jim) 
+
+
 **June 2, 2023**
 
 *Spatial Data Management*
