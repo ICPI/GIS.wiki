@@ -4,7 +4,7 @@
 * Developing a pre and post test for our GIS course (Ed)
 
 *Spatial Data Management*
-* VcPepfarPolygons for the Q3-Initial release (Nate)
+* VcPepfarPolygons and VcPepfarFacilities for the Q3-Initial release (Nate)
 
 *Other*
 * CDC abstracts for several upcoming conferences (Jim) 
