@@ -2,6 +2,7 @@
 
 *Analytics & System Development*
 * Developing a pre and post test for our GIS course (Ed)
+* Panorama mapping platform changes (Nate)
 
 *Spatial Data Management*
 * VcPepfarPolygons and VcPepfarFacilities for the Q3-Initial release (Nate)
