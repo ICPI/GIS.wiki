@@ -1,3 +1,11 @@
+**November 3, 2023**
+
+* Call frequency (All)
+* Updates (All)
+* PEPFAR mapping requirements and software (Nate)
+* [Macharia et al.](https://gh.bmj.com/content/8/10/e013471) and [Gueye et al.](https://doi.org/10.1101/2023.05.22.23290283) papers
+
+
 **August 4, 2023**
 
 *Analytics & System Development*
