@@ -1,3 +1,8 @@
+**January 5, 2024**
+* [USAID Geospatial Strategy](https://www.usaid.gov/geospatial-strategy) (All)
+* PVA Course in the New Year
+* [Macharia et al.](https://gh.bmj.com/content/8/10/e013471) and [Gueye et al.](https://doi.org/10.1101/2023.05.22.23290283) papers
+
 **December 1, 2023**
 
 * Sea-level-rise abstract for AIDS 2024
