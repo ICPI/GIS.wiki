@@ -1,3 +1,7 @@
+**February 2, 2024**
+* Data management update: Burundi, Eswatini, Nigeria (Nate)
+* Climate and PEPFAR: looking forward (all)
+
 **January 5, 2024**
 * [USAID Geospatial Strategy](https://www.usaid.gov/geospatial-strategy) (All)
 * PVA Course in the New Year
