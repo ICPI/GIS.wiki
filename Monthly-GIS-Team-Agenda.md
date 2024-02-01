@@ -1,7 +1,7 @@
 **February 2, 2024**
 * Data management update: Burundi, Eswatini, Nigeria (Nate)
 * ArcMap retiring
-* Climate and PEPFAR: looking forward see [Mora paper](https://www.researchgate.net/publication/318173438_Global_risk_of_deadly_heat) (all)
+* Climate and PEPFAR: looking forward, see [Mora paper](https://www.researchgate.net/publication/318173438_Global_risk_of_deadly_heat) (all)
 * February 29th, virtual symposium on climate and health
 
 **January 5, 2024**
