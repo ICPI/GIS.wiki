@@ -1,5 +1,6 @@
 **February 2, 2024**
 * Data management update: Burundi, Eswatini, Nigeria (Nate)
+* ArcMap retiring
 * Climate and PEPFAR: looking forward (all)
 
 **January 5, 2024**
