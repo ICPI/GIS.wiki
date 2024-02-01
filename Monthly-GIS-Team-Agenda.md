@@ -2,6 +2,7 @@
 * Data management update: Burundi, Eswatini, Nigeria (Nate)
 * ArcMap retiring
 * Climate and PEPFAR: looking forward (all)
+* February 29th, virtual symposium on climate and health
 
 **January 5, 2024**
 * [USAID Geospatial Strategy](https://www.usaid.gov/geospatial-strategy) (All)
